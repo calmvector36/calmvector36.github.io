@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91猎网_高端人才猎头招聘平台_企业定制寻访服务</title>
+<meta name="description" content="91猎网是专注高端人才寻访的猎头招聘平台，覆盖互联网、制造、医疗与金融行业，提供企业定制招聘、人才地图与薪酬参考，助力高效精准招人。">
+<meta name="keywords" content="91猎网,猎头平台,高端人才招聘,人才寻访,企业定制招聘">
+<meta name="author" content="91猎网">
+<meta property="og:title" content="91猎网_高端人才猎头招聘平台_企业定制寻访服务">
+<meta property="og:description" content="91猎网专注高端人才寻访，企业定制招聘与人才地图服务，让关键岗位更快到岗。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.91liewang.example/">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fa8;
+  --brand-3:#7fb3c8;
+  --accent:#e08a3c;
+  --ink:#22303c;
+  --ink-2:#4a5a68;
+  --line:#dde5ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(31,78,121,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:40px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;
+}
+.nav-toggle i{display:block;height:2px;width:20px;margin:0 auto;background:var(--brand);transition:.25s;}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+nav.mainnav ul{list-style:none;margin:0;padding:0;}
+nav.mainnav a{
+  display:block;padding:.55rem .1rem;font-size:.95rem;font-weight:600;color:var(--ink-2);
+  border-bottom:2px solid transparent;
+}
+nav.mainnav a:hover,nav.mainnav a:focus{color:var(--brand);border-bottom-color:var(--brand-3);}
+nav.mainnav{
+  display:none;position:absolute;left:0;right:0;top:100%;
+  background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+}
+nav.mainnav.open{display:block;}
+nav.mainnav ul{width:min(100% - 2rem,var(--maxw));margin-inline:auto;padding:.4rem 0 1rem;}
+nav.mainnav a{padding:.75rem .2rem;border-bottom:1px solid var(--line);}
+.btn{
+  display:inline-block;padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  text-align:center;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,78,121,.28);}
+.btn-primary:hover{background:#173c5e;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-3);}
+.btn-ghost:hover{background:#eef5f9;color:var(--brand);}
+.btn-sm{padding:.45rem .9rem;font-size:.85rem;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#16394f 0%,#1f4e79 45%,#2f7fa8 100%);
+  color:#eaf4f9;padding:3.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,138,60,.30),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;gap:2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{
+  font-size:1.85rem;line-height:1.35;margin:0 0 1rem;color:#fff;letter-spacing:.01em;
+}
+.hero p.lead{margin:0 0 1.5rem;color:#cfe3ee;font-size:1rem;}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:.75rem;}
+.hero .btn-primary{background:var(--accent);box-shadow:0 8px 22px rgba(224,138,60,.35);}
+.hero .btn-primary:hover{background:#c9762c;}
+.hero .btn-ghost{background:transparent;color:#eaf4f9;border-color:rgba(234,244,249,.55);}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.9rem;}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.20);
+  border-radius:12px;padding:.8rem .9rem;
+}
+.stat b{display:block;font-size:1.35rem;color:#fff;line-height:1.2;}
+.stat span{font-size:.82rem;color:#bcd6e5;}
+.hero-visual{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 45px rgba(0,0,0,.30);}
+
+/* Search */
+.search-panel{
+  background:#fff;border-radius:var(--radius);padding:1.1rem;margin-top:-2.2rem;position:relative;z-index:5;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.search-row{display:flex;flex-wrap:wrap;gap:.6rem;}
+.search-row input[type="search"],.search-row select{
+  flex:1 1 190px;min-width:0;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;color:var(--ink);background:#fbfdfe;
+}
+.search-hint{margin:.6rem 0 0;font-size:.85rem;color:var(--ink-2);min-height:1.2em;}
+
+/* Sections */
+section{padding:3rem 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head h2{font-size:1.5rem;margin:0 0 .5rem;color:var(--brand);}
+.section-head p{margin:0;color:var(--ink-2);}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.alt{background:#eaf2f7;}
+
+/* Cards */
+.grid-3{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:0 2px 10px rgba(31,78,121,.05);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3);}
+.card h3{font-size:1.12rem;margin:.2rem 0 .6rem;color:var(--brand);}
+.card p{margin:0 0 .8rem;color:var(--ink-2);font-size:.95rem;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+  background:#e6f0f6;color:var(--brand);
+}
+.meta{font-size:.82rem;color:#7b8b98;}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--brand-3);background:#fff;color:var(--brand);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.chip:hover{background:#eef5f9;}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* article / insight */
+.insight-list{display:grid;gap:1.1rem;}
+.insight{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+}
+.insight h3{margin:.35rem 0 .5rem;font-size:1.1rem;color:var(--brand);}
+.insight p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem;}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.84rem;
+  font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.act:hover{border-color:var(--brand-3);color:var(--brand);background:#f2f8fb;}
+.act.liked{background:#fdf1e6;border-color:var(--accent);color:#b9691f;}
+.act.saved{background:#e9f4ef;border-color:#2f8a63;color:#22694b;}
+
+/* comment expand */
+.comment{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;margin-top:.7rem;
+  border-left:3px solid var(--brand-3);padding-left:.9rem;
+}
+.comment.open{max-height:520px;}
+.comment p{margin:.4rem 0;font-size:.9rem;color:var(--ink-2);}
+
+/* process steps */
+.steps{display:grid;gap:1rem;counter-reset:step;grid-template-columns:1fr;}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.2rem 3.4rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1rem;top:1.15rem;width:1.9rem;height:1.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.9rem;
+}
+.step h3{margin:.1rem 0 .45rem;font-size:1.02rem;color:var(--brand);}
+.step p{margin:0;font-size:.93rem;color:var(--ink-2);}
+
+/* cases */
+.case-grid{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.case-body{padding:1.2rem;}
+.case-body h3{margin:.3rem 0 .5rem;font-size:1.08rem;color:var(--brand);}
+.case-body p{margin:0 0 .8rem;font-size:.94rem;color:var(--ink-2);}
+.kv{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.82rem;color:var(--ink-2);}
+.kv span{background:#f1f6f9;border-radius:8px;padding:.2rem .6rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4fafd;}
+.faq-q .plus{color:var(--brand-2);font-weight:800;transition:transform .2s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-item.open .faq-a{max-height:400px;}
+.faq-a p{margin:0;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#1f4e79,#2f7fa8);color:#eaf4f9;border-radius:var(--radius);
+  padding:2.2rem 1.5rem;text-align:center;
+}
+.cta-band h2{color:#fff;font-size:1.4rem;margin:0 0 .7rem;}
+.cta-band p{margin:0 0 1.3rem;color:#cfe3ee;}
+
+/* footer */
+footer.site{background:#15303f;color:#b9cfdc;padding:2.4rem 0 1.4rem;font-size:.92rem;}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.45rem;}
+footer.site a{color:#b9cfdc;}
+footer.site a:hover{color:#fff;}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.84rem;color:#8fa9b9;text-align:center;}
+
+/* misc floating */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.25s;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:#173c5e;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#15303f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,36,48,.55);display:none;z-index:90;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-backdrop.open{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:88vh;overflow:auto;
+}
+.modal h2{font-size:1.2rem;margin:0 0 .8rem;color:var(--brand);}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal-close{
+  float:right;border:0;background:#f1f6f9;color:var(--ink-2);width:34px;height:34px;border-radius:50%;
+  cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal-close:hover{background:#e2edf4;color:var(--brand);}
+form.modal-form label{display:block;font-size:.86rem;font-weight:700;margin:.7rem 0 .3rem;color:var(--ink);}
+form.modal-form input,form.modal-form textarea,form.modal-form select{
+  width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.94rem;font-family:inherit;
+}
+form.modal-form textarea{min-height:88px;resize:vertical;}
+.form-note{font-size:.8rem;color:#7b8b98;margin-top:.5rem;}
+.hidden{display:none !important;}
+
+/* Responsive */
+@media (min-width:640px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .case-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .hero h1{font-size:2.1rem;}
+}
+@media (min-width:768px){
+  .hero{padding:4rem 0 4.4rem;}
+  .foot-grid{grid-template-columns:2fr 1fr 1fr 1.3fr;}
+  .section-head h2{font-size:1.7rem;}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none;}
+  nav.mainnav{display:block;position:static;background:none;border:0;box-shadow:none;margin-left:auto;}
+  nav.mainnav ul{display:flex;gap:1.6rem;width:auto;padding:0;margin:0;}
+  nav.mainnav a{border-bottom:2px solid transparent;padding:.4rem 0;}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:3rem;}
+  .hero h1{font-size:2.5rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .case-grid{grid-template-columns:repeat(3,1fr);}
+  .steps{grid-template-columns:repeat(4,1fr);}
+  .stats{grid-template-columns:repeat(4,1fr);}
+  section{padding:4rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="91猎网 首页">91<span>猎网</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">服务体系</a></li>
+        <li><a href="#industries">行业深耕</a></li>
+        <li><a href="#cases">寻访案例</a></li>
+        <li><a href="#insights">观点洞察</a></li>
+        <li><a href="#process">交付流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系洽谈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">高端人才寻访平台</span>
+        <h1 id="heroTitle">91猎网：让关键岗位更快遇见真正合适的人</h1>
+        <p class="lead">91猎网深耕高端人才寻访，围绕企业的战略用人需求组建专属顾问小组，以行业人才地图、定向挖猎与背景核实三项核心能力，缩短决策周期，降低错配成本，让每一次招聘都经得起时间检验。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact">提交招聘需求</a>
+          <a class="btn btn-ghost" href="#insights">查看行业洞察</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>4200+</b><span>累计服务企业客户</span></div>
+          <div class="stat"><b>31</b><span>覆盖重点城市</span></div>
+          <div class="stat"><b>68%</b><span>平均到岗周期缩短</span></div>
+          <div class="stat"><b>18000+</b><span>在册活跃人才顾问</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=960&q=70" width="960" height="640" loading="eager" alt="91猎网顾问团队围绕高端人才寻访方案进行面对面沟通">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="search-panel">
+      <form class="search-row" role="search" onsubmit="return false;">
+        <label class="sr-only" for="kw">搜索91猎网洞察内容</label>
+        <input id="kw" type="search" placeholder="搜索：人才地图、薪酬报告、离职风险……" autocomplete="off">
+        <label class="sr-only" for="cat">筛选行业</label>
+        <select id="cat">
+          <option value="">全部行业</option>
+          <option value="互联网">互联网</option>
+          <option value="制造业">制造业</option>
+          <option value="医疗健康">医疗健康</option>
+          <option value="金融">金融</option>
+        </select>
+        <button class="btn btn-primary" type="button" id="searchBtn">筛选洞察</button>
+      </form>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前显示全部洞察内容，可输入关键词或选择行业进行筛选。</p>
+    </div>
+  </div>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Services</span>
+        <h2 id="servicesTitle">91猎网的三类核心寻访服务</h2>
+        <p>不同阶段的组织，对高端人才的诉求并不相同。91猎网将服务拆解为可组合的模块，企业可以按岗位难度与时间窗口自由选择，顾问团队全程跟进至候选人顺利入职并通过试用期。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">定制寻访</span>
+          <h3>关键岗位定向猎聘</h3>
+          <p>针对技术负责人、财务总监、区域销售总经理等高难度岗位，91猎网安排两名以上顾问并行推进，先绘制目标企业人才地图，再通过背调式沟通确认候选人的真实动机与稳定性。</p>
+        </article>
+        <article class="card">
+          <span class="tag">情报支持</span>
+          <h3>行业人才地图与薪酬参考</h3>
+          <p>围绕客户所在的细分赛道，输出组织架构对比、团队规模分布与薪酬区间参考，帮助企业在下达招聘需求前就把岗位画像、预期待遇与面试节奏对齐清楚。</p>
+        </article>
+        <article class="card">
+          <span class="tag">组织留存</span>
+          <h3>入职衔接与试用期陪跑</h3>
+          <p>候选人拿到录用通知只是第一步。91猎网在入职前两周介入沟通，协助双方明确关键目标与汇报关系，降低因预期落差导致的二次流失风险。</p>
+        </article>
+        <article class="card">
+          <span class="tag">批量交付</span>
+          <h3>团队搭建项目制服务</h3>
+          <p>当企业需要在一个季度内组建新团队时，91猎网以项目制方式配置寻访资源，按岗位优先级排期，定期同步进展与市场反馈，避免多个岗位争抢同一批候选人。</p>
+        </article>
+        <article class="card">
+          <span class="tag">人才储备</span>
+          <h3>被动求职者激活</h3>
+          <p>大量优质人才并不在招聘网站上投递简历。91猎网通过长期维护的顾问网络与行业社群，定向触达处于观望状态的被动求职者，并为其提供岗位价值的完整说明。</p>
+        </article>
+        <article class="card">
+          <span class="tag">风险控制</span>
+          <h3>背景核实与信息复核</h3>
+          <p>针对关键管理岗位，91猎网提供履历时间线核对、任职评价交叉验证与稳定性评估，帮助企业规避履历包装带来的用人风险，让决策依据更加扎实。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="industries" class="alt" aria-labelledby="industriesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Industries</span>
+        <h2 id="industriesTitle">聚焦四个长期深耕的人才行业</h2>
+        <p>91猎网并不追求岗位数量上的铺开，而是在少数行业里持续积累人脉深度与组织认知。行业顾问大多拥有相关一线从业经历，能够理解客户业务语言与真实用人逻辑。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">互联网</span>
+          <h3>技术与管理双线寻访</h3>
+          <p>覆盖算法、平台架构、数据安全与产品运营等方向。91猎网顾问熟悉技术团队的岗位分级与协作方式，能够判断候选人过往项目与目标岗位的真实匹配度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">制造业</span>
+          <h3>精益生产与供应链岗位</h3>
+          <p>面向新能源、精密加工与智能装备企业，围绕工艺工程、质量管理、供应链计划等岗位开展寻访，关注候选人在产能爬坡与良率提升中的实际经历。</p>
+        </article>
+        <article class="card">
+          <span class="tag">医疗健康</span>
+          <h3>研发与临床事务岗</h3>
+          <p>服务药品研发、医疗器械与诊断企业，寻访方向包括注册事务、临床试验运营与质量体系管理，强调合规经验与项目阶段的匹配。</p>
+        </article>
+        <article class="card">
+          <span class="tag">金融</span>
+          <h3>风险与投研岗位</h3>
+          <p>围绕量化研究、风险管理、合规内控与资产配置等岗位，91猎网顾问注重候选人过往策略表现与风险偏好的稳定性，帮助机构降低试错成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Cases</span>
+        <h2 id="casesTitle">91猎网近期寻访案例</h2>
+        <p>以下案例经过信息脱敏，重点呈现岗位难点、寻访策略与阶段性结果，供企业在制定招聘计划时参考。</p>
+      </div>
+      <div class="chips" role="group" aria-label="案例行业筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部案例</button>
+        <button class="chip" type="button" data-filter="互联网" aria-pressed="false">互联网</button>
+        <button class="chip" type="button" data-filter="制造业" aria-pressed="false">制造业</button>
+        <button class="chip" type="button" data-filter="医疗健康" aria-pressed="false">医疗健康</button>
+        <button class="chip" type="button" data-filter="金融" aria-pressed="false">金融</button>
+      </div>
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-cat="互联网">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=720&q=70" width="720" height="430" loading="lazy" alt="互联网团队在会议室讨论高端技术人才招聘需求">
+          <div class="case-body">
+            <span class="tag">互联网</span>
+            <h3>数据平台负责人寻访</h3>
+            <p>客户需要一位兼具大规模数据治理经验与团队管理能力的负责人。91猎网先锁定八家目标企业，两周内完成人才地图，最终在五周内完成录用。</p>
+            <div class="kv"><span>周期 35 天</span><span>推荐 6 人</span><span>面试通过 2 人</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="制造业">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=720&q=70" width="720" height="430" loading="lazy" alt="制造车间内的工艺工程师进行设备调试">
+          <div class="case-body">
+            <span class="tag">制造业</span>
+            <h3>新能源工艺总监补位</h3>
+            <p>产线扩产期间，原有工艺团队出现管理空白。91猎网顾问围绕良率改善案例展开访谈，筛出具备量产爬坡经验的候选池，并按周同步进展。</p>
+            <div class="kv"><span>周期 42 天</span><span>推荐 9 人</span><span>入职 1 人</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="医疗健康">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=720&q=70" width="720" height="430" loading="lazy" alt="医疗健康行业研发人员查看实验数据记录">
+          <div class="case-body">
+            <span class="tag">医疗健康</span>
+            <h3>注册事务负责人引进</h3>
+            <p>候选人对跨区域注册流程的理解成为核心难点。91猎网通过交叉背调确认其申报经验与项目节点，最终帮助客户在窗口期内完成关键岗位补位。</p>
+            <div class="kv"><span>周期 48 天</span><span>推荐 5 人</span><span>试用期通过</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="金融">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=720&q=70" width="720" height="430" loading="lazy" alt="金融机构投研团队分析市场数据图表">
+          <div class="case-body">
+            <span class="tag">金融</span>
+            <h3>量化策略研究员招聘</h3>
+            <p>岗位对策略稳定性与风险控制要求极高。91猎网以同赛道策略框架为线索筛选候选人，并在面试前统一双方对业绩归因的判断标准。</p>
+            <div class="kv"><span>周期 39 天</span><span>推荐 7 人</span><span>入职 1 人</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="互联网">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=720&q=70" width="720" height="430" loading="lazy" alt="互联网产品团队在白板上梳理高端岗位职责">
+          <div class="case-body">
+            <span class="tag">互联网</span>
+            <h3>安全合规负责人寻访</h3>
+            <p>客户业务出海带来合规压力。91猎网聚焦具备跨国数据合规经历的候选人，通过三轮沟通确认其落地经验与跨部门协作能力。</p>
+            <div class="kv"><span>周期 37 天</span><span>推荐 4 人</span><span>入职 1 人</span></div>
+          </div>
+        </article>
+        <article class="case" data-cat="制造业">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=720&q=70" width="720" height="430" loading="lazy" alt="制造业质量管理人员在生产线旁进行质量检查">
+          <div class="case-body">
+            <span class="tag">制造业</span>
+            <h3>质量管理经理批量补位</h3>
+            <p>两个基地同时招聘质量经理。91猎网以项目制方式排期，避免同批候选人重复推荐，最终在两个月内完成两地岗位交付。</p>
+            <div class="kv"><span>周期 52 天</span><span>推荐 11 人</span><span>入职 2 人</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="search-hint" id="caseHint" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="insights" class="alt" aria-labelledby="insightsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Insights</span>
+        <h2 id="insightsTitle">观点洞察：招聘市场的真实变化</h2>
+        <p>91猎网顾问持续观察候选人的流动方向与企业的用人节奏。以下内容为阶段性观察与研究整理，供人力资源负责人在制定年度招聘计划时参考。</p>
+      </div>
+      <div class="insight-list" id="insightList">
+
+        <article class="insight" data-cat="互联网" data-text="人才地图 技术负责人 互联网 算法 招聘">
+          <span class="tag">互联网</span> <span class="meta">2026年11月 · 顾问团队</span>
+          <h3>技术负责人寻访：为什么人才地图比简历更重要</h3>
+          <p>当岗位级别上升到技术负责人，公开渠道的简历数量会急剧减少。91猎网在多个项目中发现，先花两周绘制目标企业的人才地图，明确团队规模、技术栈与汇报关系，往往比盲目投递更高效。人才地图也能帮助客户判断市场薪资水位，避免在面试后期因预期差距而中断沟通。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-label="点赞该洞察"><span class="ico">👍</span> 点赞 <b>128</b></button>
+            <button class="act save" type="button" aria-label="收藏该洞察"><span class="ico">☆</span> 收藏</button>
+            <button class="act toggle-comment" type="button" aria-expanded="false">展开评论</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+          <div class="comment">
+            <p><strong>企业HR：</strong>我们今年正是卡在技术负责人这关，地图思路很有参考价值。</p>
+            <p><strong>候选人顾问：</strong>补充一点，沟通时要把团队现状讲清楚，很多技术人才更在意真实的技术挑战。</p>
+          </div>
+        </article>
+
+        <article class="insight" data-cat="制造业" data-text="薪酬 制造业 工艺 招聘 人才 离职">
+          <span class="tag">制造业</span> <span class="meta">2026年10月 · 顾问团队</span>
+          <h3>制造业薪酬参考：工艺与质量岗位的谈判空间在哪里</h3>
+          <p>91猎网在近一年的制造业寻访中观察到，工艺与质量岗位的薪酬弹性往往不体现在固定薪资，而体现在项目奖金与轮岗机会上。企业在谈判阶段若能明确说明三年内的成长路径，成单率会明显提升。与此同时，候选人对异地调动的接受度正在下降，通勤与住宿安排需要在初期沟通中讲透。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-label="点赞该洞察"><span class="ico">👍</span> 点赞 <b>96</b></button>
+            <button class="act save" type="button" aria-label="收藏该洞察"><span class="ico">☆</span> 收藏</button>
+            <button class="act toggle-comment" type="button" aria-expanded="false">展开评论</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+          <div class="comment">
+            <p><strong>制造企业负责人：</strong>成长路径确实是关键，我们之前只谈钱，效果一般。</p>
+            <p><strong>92猎网观察员：</strong>地理因素是今年制造业候选人最大的顾虑，需要提前铺垫。</p>
+          </div>
+        </article>
+
+        <article class="insight" data-cat="医疗健康" data-text="医疗健康 注册 研发 人才 合规 招聘">
+          <span class="tag">医疗健康</span> <span class="meta">2026年9月 · 顾问团队</span>
+          <h3>医疗健康人才寻访：合规经验如何量化评估</h3>
+          <p>注册事务与临床运营岗位的候选人，履历上的项目名称相似度很高，但实际承担的环节差异巨大。91猎网建议客户在面试前先明确三个问题：候选人负责过哪个申报阶段、遇到过哪类发补、如何在多方协作中推进节奏。把这三项写成结构化评估表，能显著提升面试效率与判断一致性。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-label="点赞该洞察"><span class="ico">👍</span> 点赞 <b>74</b></button>
+            <button class="act save" type="button" aria-label="收藏该洞察"><span class="ico">☆</span> 收藏</button>
+            <button class="act toggle-comment" type="button" aria-expanded="false">展开评论</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+          <div class="comment">
+            <p><strong>医疗器械HR：</strong>结构化评估表这个方法我们下季度就用起来。</p>
+            <p><strong>候选人顾问：</strong>面试官提前准备，对候选人的体验也很加分。</p>
+          </div>
+        </article>
+
+        <article class="insight" data-cat="金融" data-text="金融 量化 风控 薪酬 招聘 人才">
+          <span class="tag">金融</span> <span class="meta">2026年8月 · 顾问团队</span>
+          <h3>金融岗位招聘：稳定性比短期业绩更难验证</h3>
+          <p>在量化研究与风险控制岗位的寻访中，短期业绩容易展示，长期稳定性却难以判断。91猎网通过两轮交叉访谈了解候选人换岗的真实动因，并关注其在不同市场周期中的表现。对企业而言，把面试重点放在决策过程与风险偏好上，往往比追问业绩数字更有信息量。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-label="点赞该洞察"><span class="ico">👍</span> 点赞 <b>61</b></button>
+            <button class="act save" type="button" aria-label="收藏该洞察"><span class="ico">☆</span> 收藏</button>
+            <button class="act toggle-comment" type="button" aria-expanded="false">展开评论</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+          <div class="comment">
+            <p><strong>投研负责人：</strong>风险偏好这个问题问得好，很多候选人会被问懵。</p>
+            <p><strong>候选人顾问：</strong>把决策过程讲清楚，也是候选人自我梳理的好机会。</p>
+          </div>
+        </article>
+
+        <article class="insight" data-cat="互联网" data-text="离职风险 入职衔接 试用期 互联网 人才">
+          <span class="tag">互联网</span> <span class="meta">2026年7月 · 顾问团队</span>
+          <h3>入职衔接：让候选人真正留下来的关键两周</h3>
+          <p>91猎网在多个项目中发现，录用通知发出后的两周是候选人最容易动摇的阶段。顾问团队会在此阶段与双方分别沟通，明确首个季度的关键目标、汇报关系与协作方式，避免入职后出现预期落差。对高端人才而言，被清晰欢迎的感受，比一次加薪更能带来安心。</p>
+          <div class="actions">
+            <button class="act like" type="button" aria-label="点赞该洞察"><span class="ico">👍</span> 点赞 <b>88</b></button>
+            <button class="act save" type="button" aria-label="收藏该洞察"><span class="ico">☆</span> 收藏</button>
+            <button class="act toggle-comment" type="button" aria-expanded="false">展开评论</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+          <div class="comment">
+            <p><strong>互联网HR：</strong>入职前沟通确实减少了流失，我们也在做。</p>
+            <p><strong>候选人顾问：</strong>关键是让新同事知道第一个季度被期待什么。</p>
+          </div>
+        </article>
+
+      </div>
+      <p class="search-hint" id="insightHint" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Process</span>
+        <h2 id="processTitle">91猎网的四步交付流程</h2>
+        <p>流程透明是为了让客户始终知道项目进行到哪一步。每个阶段都有明确的交付物与沟通节点，避免招聘推进过程中信息不同步。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求澄清</h3>
+          <p>与业务负责人和人力资源团队共同梳理岗位目标、能力优先级与决策链路，形成书面岗位画像。</p>
+        </article>
+        <article class="step">
+          <h3>人才地图</h3>
+          <p>锁定目标企业与团队范围，输出候选人分布与薪酬区间参考，确认寻访优先级与触达方式。</p>
+        </article>
+        <article class="step">
+          <h3>定向寻访</h3>
+          <p>顾问分批触达目标人选，完成初筛与动机确认，按周同步推荐进展与市场反馈。</p>
+        </article>
+        <article class="step">
+          <h3>入职陪跑</h3>
+          <p>协助薪酬谈判与入职安排，在试用期内回访双方，及时化解适应期内的沟通问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于91猎网服务的常见问题</h2>
+        <p>以下问题整理自客户在咨询与项目执行中的高频疑问。若仍有具体情况需要沟通，可通过页面底部入口提交需求。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91猎网与普通招聘渠道的区别是什么？<span class="plus">+</span></button>
+          <div class="faq-a"><p>普通招聘渠道以发布职位和收取简历为主，候选人大多处于主动求职状态。91猎网更侧重定向寻访与被动求职者激活，顾问会先理解业务与岗位的真实难点，再按目标企业范围逐层触达，并提供人才地图与背景核实等配套支持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">项目多久可以推荐第一批候选人？<span class="plus">+</span></button>
+          <div class="faq-a"><p>通常在需求确认后的五到十个工作日内，91猎网会提交第一批推荐名单。具体节奏取决于岗位稀缺程度与目标企业范围，顾问会在启动会上给出排期建议，并在过程中按周同步进展。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否支持多个岗位同时推进？<span class="plus">+</span></button>
+          <div class="faq-a"><p>支持。91猎网采用项目制方式为批量岗位配置寻访资源，按岗位优先级排期，并建立候选人去重机制，避免同一批人才被多个岗位重复沟通，影响候选人对企业的整体印象。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">候选人入职后出现流失如何处理？<span class="plus">+</span></button>
+          <div class="faq-a"><p>91猎网在候选人入职后持续进行试用期回访，如因岗位匹配或沟通原因出现流失，顾问会复盘具体环节，并与客户协商补位方案，确保关键岗位不长期空缺。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">企业如何开始与91猎网合作？<span class="plus">+</span></button>
+          <div class="faq-a"><p>企业可通过页面底部的需求入口提交岗位信息，顾问会在一个工作日内与您联系，安排一次三十分钟的需求沟通，确认岗位画像与服务范围后再进入正式的项目启动流程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="contactTitle">正在寻找关键岗位的高端人才？</h2>
+        <p>与91猎网顾问沟通您的岗位需求，获取人才市场反馈与寻访节奏建议。</p>
+        <button class="btn btn-primary" id="openModal" type="button">提交招聘需求</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>91猎网</h3>
+        <p>91猎网是专注高端人才寻访的猎头招聘平台，以行业人才地图、定向挖猎与背景核实为核心能力，服务互联网、制造业、医疗健康与金融行业的企业客户，帮助企业缩短关键岗位的招聘周期。</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#services">定制寻访服务</a></li>
+          <li><a href="#industries">行业深耕方向</a></li>
+          <li><a href="#cases">寻访案例</a></li>
+          <li><a href="#process">交付流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容与支持</h3>
+        <ul>
+          <li><a href="#insights">观点洞察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系洽谈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作邮箱：hello@91liewang.example</li>
+          <li>服务时间：周一至周五 9:00-18:30</li>
+          <li>覆盖城市：北京 · 上海 · 深圳 · 杭州 · 成都</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 91猎网 版权所有 · 高端人才寻访与猎头招聘服务</p>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h2 id="modalTitle">提交招聘需求</h2>
+    <p>填写岗位基本信息，91猎网顾问将在一个工作日内与您联系，沟通岗位画像与寻访节奏。</p>
+    <form class="modal-form" id="demandForm">
+      <label for="company">企业名称</label>
+      <input id="company" name="company" type="text" placeholder="请输入企业名称" required>
+      <label for="position">招聘岗位</label>
+      <input id="position" name="position" type="text" placeholder="例如：数据平台负责人" required>
+      <label for="industry">所属行业</label>
+      <select id="industry" name="industry">
+        <option value="互联网">互联网</option>
+        <option value="制造业">制造业</option>
+        <option value="医疗健康">医疗健康</option>
+        <option value="金融">金融</option>
+        <option value="其他">其他</option>
+      </select>
+      <label for="note">需求说明</label>
+      <textarea id="note" name="note" placeholder="可补充岗位级别、期望到岗时间与团队情况"></textarea>
+      <p class="form-note">提交后信息仅用于本次需求沟通。</p>
+      <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" type="submit">立即提交</button>
+        <button class="btn btn-ghost" type="button" id="modalCancel">稍后再说</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91猎网",
+  "alternateName": "91猎网高端人才寻访平台",
+  "url": "https://www.91liewang.example/",
+  "description": "91猎网是专注高端人才寻访的猎头招聘平台，提供企业定制招聘、人才地图与薪酬参考服务。",
+  "areaServed": ["北京","上海","深圳","杭州","成都"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "hello@91liewang.example",
+    "contactType": "客户合作",
+    "availableLanguage": ["中文"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91猎网",
+  "url": "https://www.91liewang.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91liewang.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 洞察筛选 */
+  var kw = document.getElementById('kw');
+  var cat = document.getElementById('cat');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var insights = Array.prototype.slice.call(document.querySelectorAll('#insightList .insight'));
+
+  function filterInsights(){
+    var q = kw.value.trim().toLowerCase();
+    var c = cat.value;
+    var shown = 0;
+    insights.forEach(function(el){
+      var text = (el.getAttribute('data-text') || '') + ' ' + el.textContent;
+      var okKw = !q || text.toLowerCase().indexOf(q) > -1;
+      var okCat = !c || el.getAttribute('data-cat') === c;
+      var show = okKw && okCat;
+      el.classList.toggle('hidden', !show);
+      if(show) shown++;
+    });
+    if(!q && !c){
+      searchHint.textContent = '当前显示全部洞察内容，可输入关键词或选择行业进行筛选。';
+    }else if(shown === 0){
+      searchHint.textContent = '未找到匹配的洞察内容，请尝试更换关键词或选择其他行业。';
+      toast('没有匹配内容，请调整筛选条件');
+    }else{
+      searchHint.textContent = '已筛选出 ' + shown + ' 条相关洞察内容。';
+    }
+  }
+  searchBtn.addEventListener('click', filterInsights);
+  kw.addEventListener('input', filterInsights);
+  cat.addEventListener('change', filterInsights);
+  kw.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); filterInsights(); }
+  });
+
+  /* 案例标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cases = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case'));
+  var caseHint = document.getElementById('caseHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cases.forEach(function(el){
+        var show = (f === 'all') || el.getAttribute('data-cat') === f;
+        el.classList.toggle('hidden', !show);
+        if(show) shown++;
+      });
+      caseHint.textContent = f === 'all' ? '当前显示全部寻访案例。' : '已筛选出 ' + shown + ' 个' + f + '行业寻访案例。';
+    });
+  });
+
+  /* 点赞 / 收藏 / 评论展开 / 复制链接 */
+  document.querySelectorAll('.insight .actions').forEach(function(row){
+    var likeBtn = row.querySelector('.like');
+    var saveBtn = row.querySelector('.save');
+    var commentBtn = row.querySelector('.toggle-comment');
+    var copyBtn = row.querySelector('.copy');
+    var commentBox = row.parentElement.querySelector('.comment');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var b = likeBtn.querySelector('b');
+        var n = parseInt(b.textContent, 10);
+        if(likeBtn.classList.contains('liked')){
+          likeBtn.classList.remove('liked');
+          b.textContent = n - 1;
+          toast('已取消点赞');
+        }else{
+          likeBtn.classList.add('liked');
+          b.textContent = n + 1;
+          toast('感谢点赞支持');
+        }
+      });
+    }
+
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var on = saveBtn.classList.toggle('saved');
+        saveBtn.querySelector('.ico').textContent = on ? '★' : '☆';
+        toast(on ? '已收藏该洞察' : '已取消收藏');
+      });
+    }
+
+    if(commentBtn && commentBox){
+      commentBtn.addEventListener('click', function(){
+        var open = commentBox.classList.toggle('open');
+        commentBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        commentBtn.textContent = open ? '收起评论' : '展开评论';
+      });
+    }
+
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var url = window.location.href.split('#')[0] + '#insights';
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){
+            toast('链接已复制到剪贴板');
+          }).catch(function(){
+            toast('复制失败，请手动复制地址栏链接');
+          });
+        }else{
+          toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+        }
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 需求弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var openModal = document.getElementById('openModal');
+  var modalClose = document.getElementById('modalClose');
+  var modalCancel = document.getElementById('modalCancel');
+  var demandForm = document.getElementById('demandForm');
+
+  function showModal(){
+    backdrop.classList.add('open');
+    document.getElementById('company').focus();
+  }
+  function hideModal(){
+    backdrop.classList.remove('open');
+    openModal.focus();
+  }
+  openModal.addEventListener('click', showModal);
+  modalClose.addEventListener('click', hideModal);
+  modalCancel.addEventListener('click', hideModal);
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) hideModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('open')) hideModal();
+  });
+  demandForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!demandForm.checkValidity()){
+      demandForm.reportValidity();
+      return;
+    }
+    hideModal();
+    demandForm.reset();
+    toast('需求已提交，91猎网顾问将尽快与您联系');
+  });
+})();
+</script>
+</body>
+            </html>
