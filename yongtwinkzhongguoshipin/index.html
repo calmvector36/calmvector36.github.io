@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>twink中国视频_青春影像发布_原创短片社区</title>
+<meta name="description" content="twink中国视频专注青春主题影像创作，提供原创短片发布、创作者成长计划与影像精选榜单，记录年轻世代的真实表达。">
+<meta name="keywords" content="twink中国视频,青春影像,原创短片,影像社区,短片发布">
+<link rel="canonical" href="https://www.twinkvideo.cn/">
+<meta property="og:title" content="twink中国视频_青春影像发布_原创短片社区">
+<meta property="og:description" content="twink中国视频专注青春主题影像创作，提供原创短片发布、创作者成长计划与影像精选榜单。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "twink中国视频",
+  "url": "https://www.twinkvideo.cn/",
+  "logo": "https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=200&h=200&fit=crop",
+  "description": "twink中国视频是面向青年创作者的原创短片发布平台，聚焦青春影像创作与影像社区建设。",
+  "sameAs": ["https://www.twinkvideo.cn/"]
+}
+</script>
+<style>
+:root{
+  --brand:#3b4fd8;
+  --brand-deep:#232a6b;
+  --accent:#e8567a;
+  --mint:#22b8a0;
+  --ink:#1a1d2e;
+  --ink-soft:#4a5070;
+  --line:#e2e5f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(35,42,107,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部进度 */
+.progress-bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:999;transition:width .1s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:900;
+  background:rgba(246,247,252,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  position:relative;
+}
+.logo-mark::after{
+  content:"";position:absolute;inset:0;margin:auto;
+  width:0;height:0;border-left:9px solid #fff;
+  border-top:6px solid transparent;border-bottom:6px solid transparent;
+  transform:translateX(2px);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;white-space:nowrap;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaecf9;color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;background:#fff;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(59,79,216,.16),transparent 48%),
+    radial-gradient(circle at 85% 10%,rgba(232,86,122,.14),transparent 45%),
+    linear-gradient(160deg,#eef0fb 0%,#f9f5f8 100%);
+  padding:4rem 0 3.2rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.82rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:var(--shadow);
+}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--mint);display:block}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.95rem);line-height:1.28;
+  margin:1rem 0 .9rem;color:var(--brand-deep);letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-desc{font-size:1.02rem;color:var(--ink-soft);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;
+  border-radius:999px;font-weight:600;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,79,216,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:0 20px 50px rgba(35,42,107,.22);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-14px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;display:flex;gap:.6rem;align-items:center;
+}
+.hero-badge b{color:var(--brand)}
+.play-dot{
+  width:34px;height:34px;border-radius:50%;background:var(--accent);flex:0 0 auto;position:relative;
+}
+.play-dot::after{
+  content:"";position:absolute;inset:0;margin:auto;width:0;height:0;
+  border-left:10px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;
+  transform:translateX(1px);
+}
+
+/* 通用 section */
+section{padding:3.6rem 0}
+.sec-head{margin-bottom:2rem;max-width:46em}
+.sec-label{
+  font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.45rem,2.8vw,2rem);color:var(--brand-deep);line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin-top:.7rem}
+
+/* 数据/能力 */
+.facts{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.fact{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.fact:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.fact strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.fact span{font-size:.86rem;color:var(--ink-soft)}
+
+/* 筛选工具 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  padding:.44rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.88rem;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+  min-width:14rem;flex:0 1 320px;
+}
+.search-box input{border:none;outline:none;background:transparent;flex:1;font-size:.9rem;color:var(--ink);padding:.35rem 0}
+.search-box input::placeholder{color:#9aa1bf}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.82rem;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.filter-hint{width:100%;font-size:.85rem;color:var(--ink-soft);min-height:1.2em}
+
+/* 视频卡片 */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(35,42,107,.13);border-color:#cdd2ee}
+.card.is-hidden{display:none}
+.card-thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfe3f5}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-dur{
+  position:absolute;right:.6rem;bottom:.6rem;background:rgba(26,29,46,.78);
+  color:#fff;font-size:.75rem;padding:.12rem .5rem;border-radius:6px;
+}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-cat{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+.card h3{font-size:1.06rem;line-height:1.45;color:var(--brand-deep)}
+.card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:.82rem;color:#7d84a5}
+.card-actions{display:flex;gap:.5rem;margin-top:.3rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.83rem;color:var(--ink-soft);
+  border:1px solid var(--line);border-radius:999px;padding:.28rem .72rem;transition:.2s;background:#fff;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:#ffeef3;border-color:#f4b6c7;color:#d43a66}
+.icon-btn.saved{background:#eef0ff;border-color:#bfc7f5;color:var(--brand-deep)}
+.empty-hint{
+  display:none;text-align:center;padding:2.5rem 1rem;border:1px dashed #c9cfe8;
+  border-radius:var(--radius);color:var(--ink-soft);background:#fff;
+}
+.empty-hint.show{display:block}
+
+/* 关于 */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-media img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)}
+.about-text p{color:var(--ink-soft);margin-bottom:.9rem}
+.about-list li{display:flex;gap:.6rem;margin-bottom:.6rem;font-size:.94rem;color:var(--ink)}
+.about-list li::before{
+  content:"";width:8px;height:8px;border-radius:50%;background:var(--mint);margin-top:.62rem;flex:0 0 auto;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--brand-deep);
+}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-a p{padding:0 1.2rem 1.1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* CTA & 页脚 */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  border-radius:24px;color:#fff;padding:2.6rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.4}
+.cta p{color:rgba(255,255,255,.82);margin-top:.7rem;font-size:.95rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:flex-end}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.cta .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta .btn-primary:hover{background:#eef0ff}
+.site-footer{background:#151830;color:#c8cce5;padding:3rem 0 1.6rem;margin-top:3.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.footer-brand .logo{color:#fff}
+.footer-brand p{color:#9096b8;font-size:.88rem;margin-top:.9rem;max-width:24em}
+.footer-col h3{font-size:.9rem;color:#fff;letter-spacing:1px;margin-bottom:.9rem}
+.footer-col a{display:block;font-size:.88rem;color:#9096b8;padding:.22rem 0;transition:color .2s}
+.footer-col a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:#7c82a6;
+}
+
+/* 悬浮按钮 & Toast & 弹窗 */
+.float-btns{position:fixed;right:1.2rem;bottom:1.4rem;display:flex;flex-direction:column;gap:.6rem;z-index:800}
+.float-btn{
+  width:46px;height:46px;border-radius:50%;background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;
+  font-size:1rem;color:var(--brand-deep);transition:.2s;
+}
+.float-btn:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none;transition:.25s}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{
+  position:fixed;left:50%;bottom:2.4rem;transform:translate(-50%,20px);
+  background:#1a1d2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:1000;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(21,24,48,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:1001;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;padding:1.8rem;width:min(520px,100%);
+  box-shadow:0 24px 60px rgba(21,24,48,.35);position:relative;
+}
+.modal h3{color:var(--brand-deep);font-size:1.2rem;margin-bottom:.7rem}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  position:absolute;top:.8rem;right:.9rem;width:34px;height:34px;border-radius:50%;
+  background:var(--bg);color:var(--ink-soft);font-size:1.1rem;
+}
+.modal-close:hover{background:#e6e9f7}
+.modal-field{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.modal-field input{
+  flex:1;min-width:12rem;border:1px solid var(--line);border-radius:10px;
+  padding:.65rem .9rem;font-size:.9rem;outline:none;
+}
+.modal-field input:focus{border-color:var(--brand)}
+.modal-field button{
+  background:var(--brand);color:#fff;border-radius:10px;padding:.65rem 1.2rem;font-weight:600;
+}
+.modal-field button:hover{background:var(--brand-deep)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .facts-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:2rem}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;
+    display:none;box-shadow:0 14px 30px rgba(35,42,107,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .nav-toggle{display:flex;margin-left:auto}
+  .hero{padding:2.6rem 0 2.2rem}
+  .hero-stats{gap:1.4rem}
+  .grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;flex:1 1 100%;min-width:0}
+  .filter-bar{gap:.5rem}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:0;bottom:-10px}
+}
+@media (max-width:480px){
+  .facts-grid{grid-template-columns:1fr}
+  .hero-stats div strong{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="twink中国视频 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      twink中国视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#works">影像精选</a>
+      <a href="#about">关于平台</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">创作者入口</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="hero-tag"><i aria-hidden="true"></i>青春影像 · 创作者社区</span>
+        <h1>用<em>twink中国视频</em>记录年轻世代的真实表达</h1>
+        <p class="hero-desc">twink中国视频是一个围绕青春主题展开的原创短片平台。我们相信，每一段真诚的镜头都值得被看见：从校园日常、城市漫游到自我表达的影像实验，这里聚集了持续创作的中文青年影像作者，也聚集了愿意安静看完一条短片的观众。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">浏览影像精选</a>
+          <a href="#join" class="btn btn-ghost">成为创作者</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,860+</strong><span>在库原创短片</span></div>
+          <div><strong>420</strong><span>活跃创作账号</span></div>
+          <div><strong>7.9亿</strong><span>年度播放时长</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1200&h=900&fit=crop" alt="青年创作者使用相机拍摄青春主题短片的现场画面" width="1200" height="900" loading="eager">
+        <div class="hero-badge">
+          <span class="play-dot" aria-hidden="true"></span>
+          <span><b>本周上新</b> · 48 条青春影像</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts">
+    <div class="container">
+      <div class="facts-grid">
+        <div class="fact"><strong>12 类</strong><span>影像主题分区</span></div>
+        <div class="fact"><strong>96%</strong><span>创作者续更率</span></div>
+        <div class="fact"><strong>4K</strong><span>支持高清在线播放</span></div>
+        <div class="fact"><strong>24h</strong><span>审核与推荐时效</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-label">Featured Works</span>
+        <h2>twink中国视频 · 影像精选</h2>
+        <p>以下作品由平台编辑团队每周从海量投稿中筛选，涵盖青春纪实、城市漫游、声音实验与人物访谈等方向。你可以用标签或关键词快速定位感兴趣的内容。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影像筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="纪实">青春纪实</button>
+        <button class="chip" data-cat="城市">城市漫游</button>
+        <button class="chip" data-cat="实验">影像实验</button>
+        <button class="chip" data-cat="访谈">人物访谈</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索作品、作者或主题…" aria-label="搜索影像内容">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <p class="filter-hint" id="filterHint" aria-live="polite"></p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="纪实" data-keywords="校园 自习室 青春 日常 短片">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=800&h=500&fit=crop" alt="青涩校园走廊里学生走过窗边的青春纪实短片画面" width="800" height="500" loading="lazy">
+            <span class="card-dur">05:42</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">青春纪实</span>
+            <h3>《走廊尽头的光》自习室深夜纪实</h3>
+            <p>跟随三位毕业班学生记录备考季的最后三十天，镜头安静地停在翻动的书页和窗外的路灯上，呈现一种不喧哗的少年坚持。</p>
+            <div class="card-meta"><span>作者：林一舟</span><span>· 2026-11-28</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为《走廊尽头的光》点赞">♡ <span class="like-count">286</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏《走廊尽头的光》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-keywords="城市 通勤 地铁 街拍 清晨">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800&h=500&fit=crop" alt="清晨城市街道与通勤人群的城市漫游短片取景画面" width="800" height="500" loading="lazy">
+            <span class="card-dur">08:15</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">城市漫游</span>
+            <h3>《六点二十的站台》城市通勤观察</h3>
+            <p>以一趟早班地铁为线索，串起早餐摊、天桥与写字楼大堂，用疏朗的剪辑讲述一座城市在清晨苏醒的声音层次。</p>
+            <div class="card-meta"><span>作者：周未白</span><span>· 2026-11-22</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为《六点二十的站台》点赞">♡ <span class="like-count">194</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏《六点二十的站台》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="实验" data-keywords="影像 实验 光影 抽象 短片">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&h=500&fit=crop" alt="光影交错的影像实验短片拍摄与后期制作画面" width="800" height="500" loading="lazy">
+            <span class="card-dur">03:28</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">影像实验</span>
+            <h3>《玻璃与慢门》一次关于光线的练习</h3>
+            <p>用慢门与反射完成的三分钟实验作品，作者把城市夜色拆解为流动的色块，探讨影像本身如何成为一种情绪。</p>
+            <div class="card-meta"><span>作者：陈玖</span><span>· 2026-11-19</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为《玻璃与慢门》点赞">♡ <span class="like-count">341</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏《玻璃与慢门》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="访谈" data-keywords="访谈 创作者 幕后 对话 青年">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=800&h=500&fit=crop" alt="青年编导在访谈节目中讲述短片创作幕后故事的画面" width="800" height="500" loading="lazy">
+            <span class="card-dur">11:06</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">人物访谈</span>
+            <h3>《先别急着成名》与青年编导的对谈</h3>
+            <p>我们邀请四位在twink中国视频持续更新的年轻编导，聊设备、聊预算、也聊那种拍完之后不敢回看的紧张感。</p>
+            <div class="card-meta"><span>作者：平台编辑部</span><span>· 2026-11-15</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为《先别急着成名》点赞">♡ <span class="like-count">152</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏《先别急着成名》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪实" data-keywords="青春 友情 毕业 操场 纪实">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&h=500&fit=crop" alt="黄昏操场上几名年轻人合影的青春纪实短片镜头" width="800" height="500" loading="lazy">
+            <span class="card-dur">06:54</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">青春纪实</span>
+            <h3>《操场上的十七次日落》友情记录</h3>
+            <p>五个高中生用一台旧相机记录同一块操场的十七次日落，画面不精致，却留下了彼此最松散也最真实的样子。</p>
+            <div class="card-meta"><span>作者：方屿</span><span>· 2026-11-09</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为《操场上的十七次日落》点赞">♡ <span class="like-count">407</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏《操场上的十七次日落》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-keywords="小城 夜市 烟火 城市 短片">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=500&fit=crop" alt="夜晚街边小吃摊与热气升腾的城市烟火短片段落" width="800" height="500" loading="lazy">
+            <span class="card-dur">09:37</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">城市漫游</span>
+            <h3>《烟火半径》小城夜市的十二张脸</h3>
+            <p>从摊位老板到等餐的孩子，短片用固定机位扫过整条夜市街，把热气和笑意都留在同一镜头里。</p>
+            <div class="card-meta"><span>作者：吴斯年</span><span>· 2026-11-04</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为《烟火半径》点赞">♡ <span class="like-count">233</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏《烟火半径》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-hint" id="emptyHint">没有找到匹配的作品，试试更短的关键词，或切换上方标签查看全部内容。</div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1000&h=750&fit=crop" alt="twink中国视频创作团队在后期剪辑室讨论短片结构的场景" width="1000" height="750" loading="lazy">
+      </div>
+      <div class="about-text">
+        <span class="sec-label">About Us</span>
+        <h2>关于 twink中国视频</h2>
+        <p>平台创立于城市影像创作的现场，我们最初只想解决一个问题：年轻创作者拍完片子之后，除了发在私人账号里等几十个点赞，还能去哪里？于是有了twink中国视频——一个以青春影像为核心的短片发布与交流社区。</p>
+        <p>这里不追求流量型的标题，也不鼓励把作品压缩成十五秒的碎片。我们与创作者共同约定几条朴素的呈现方式，让内容本身的完成度成为被推荐的主要依据。</p>
+        <ul class="about-list">
+          <li>坚持长尾分发：作品按主题与创作周期持续获得曝光，而不是一次性冲榜。</li>
+          <li>编辑团队每周三次人工审看，围绕叙事结构与镜头语言给出具体反馈。</li>
+          <li>提供拍摄计划、剪辑节奏与声音处理的公开课，帮助新人完成第一支作品。</li>
+          <li>为优秀短片提供线下展映机会，让屏幕里的青春影像走进真实空间。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>让下一段青春影像，出现在 twink中国视频</h2>
+          <p>无论你手上是一部手机还是一台旧微单，只要你愿意认真讲完一个故事，我们就愿意为它留一个位置。上传作品后，编辑团队会在 24 小时内完成初审并与你沟通修改建议。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openSubmitTop" type="button">投稿入口</button>
+          <button class="btn btn-ghost" id="openShare" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-label">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于投稿、播放权限与影像规范，我们整理了最常被问到的几个问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">在 twink中国视频 投稿有什么门槛？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不设粉丝量门槛。作品需为原创或已获授权的影像内容，时长建议在 90 秒至 15 分钟之间，分辨率不低于 720P，并附上简短的创作说明。个人账号注册后即可提交首支短片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">青春纪实类内容会被限流吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。平台的重点分发给青年纪实、城市观察与影像实验，这类内容在推荐位中占比最高。我们更看重作品是否完整保留了现场感，而不是画面是否足够精致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何提高作品被编辑推荐的概率？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议把封面选为叙事最清楚的一帧，标题避免过度夸张，并在简介中写清拍摄时间与地点。声音干净、节奏明确的短片会在初审环节优先进入人工复审。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">平台支持哪些形式的新人扶持？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>包括创作计划资助、器材借用与后期辅导。每月会有一次面向新作者的线上评片会，由编辑与长期创作者共同参与，逐段讨论作品的问题与可能性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">我的作品可以同时发布在其他平台吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。平台不要求独家授权，创作者始终保留作品版权。我们只希望在转载或二次剪辑时注明原始来源，让观众的注意力回到创作本身。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:#fff"><span class="logo-mark" aria-hidden="true"></span>twink中国视频</div>
+        <p>聚焦青春影像创作的中文短片社区，记录年轻世代的真实表达，支持原创、尊重创作、鼓励持续更新。</p>
+      </div>
+      <div class="footer-col">
+        <h3>影像栏目</h3>
+        <a href="#works">青春纪实</a>
+        <a href="#works">城市漫游</a>
+        <a href="#works">影像实验</a>
+        <a href="#works">人物访谈</a>
+      </div>
+      <div class="footer-col">
+        <h3>平台信息</h3>
+        <a href="#about">关于平台</a>
+        <a href="#join">创作者入口</a>
+        <a href="#faq">常见问题</a>
+        <a href="#top">回到首页</a>
+      </div>
+      <div class="footer-col">
+        <h3>创作支持</h3>
+        <a href="#faq">投稿规范</a>
+        <a href="#faq">审核说明</a>
+        <a href="#faq">合作与展映</a>
+        <a href="#faq">版权声明</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 twink中国视频 · 青春影像发布与交流平台</span>
+      <span>原创短片 · 尊重创作 · 持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-btns">
+  <button class="float-btn" id="shareFloat" type="button" aria-label="分享当前页面" title="分享">↗</button>
+  <button class="float-btn" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="submitModal" aria-label="关闭投稿弹窗">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>留下你的创作邮箱与作品名称，编辑团队会在 24 小时内联系你并安排初审。当前开放青春纪实、城市漫游与影像实验三个方向的投稿。</p>
+    <form class="modal-field" id="submitForm">
+      <input type="email" id="submitEmail" placeholder="你的邮箱" required aria-label="投稿邮箱">
+      <input type="text" id="submitTitleInput" placeholder="作品名称" required aria-label="作品名称">
+      <button type="submit">提交</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="shareModal" aria-label="关闭分享弹窗">×</button>
+    <h3 id="shareTitle">分享本页</h3>
+    <p>把 twink中国视频 推荐给同样在拍短片的朋友吧，链接已经准备好，点击下方按钮即可复制。</p>
+    <div class="modal-field">
+      <input type="text" id="shareLink" readonly aria-label="页面链接">
+      <button type="button" id="copyLinkBtn">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 顶部滚动进度与回到顶部 */
+  var bar=document.getElementById('progressBar');
+  var toTop=document.getElementById('toTop');
+  function onScroll(){
+    var h=document.documentElement;
+    var sc=h.scrollTop||document.body.scrollTop;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(sc/max*100):0)+'%';
+    toTop.classList.toggle('show',sc>380);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cards=[].slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyHint=document.getElementById('emptyHint');
+  var filterHint=document.getElementById('filterHint');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var currentCat='all';
+  var currentQuery='';
+
+  function applyFilter(){
+    var q=currentQuery.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catMatch=(currentCat==='all'||card.dataset.cat===currentCat);
+      var text=(card.textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      var qMatch=(!q||text.indexOf(q)>-1);
+      var show=catMatch&&qMatch;
+      card.classList.toggle('is-hidden',!show);
+      if(show)visible++;
+    });
+    emptyHint.classList.toggle('show',visible===0);
+    if(q||currentCat!=='all'){
+      filterHint.textContent='当前筛选：'+(currentCat==='all'?'全部标签':currentCat)+(q?' · 关键词“'+currentQuery.trim()+'”':'')+'，共 '+visible+' 条结果。';
+    }else{
+      filterHint.textContent='';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  function doSearch(){
+    currentQuery=searchInput.value;
+    applyFilter();
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('input',function(){
+    currentQuery=searchInput.value;
+    applyFilter();
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+  applyFilter();
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn=card.querySelector('.like-btn');
+    var likeCount=card.querySelector('.like-count');
+    likeBtn.addEventListener('click',function(){
+      var liked=likeBtn.classList.toggle('liked');
+      var n=parseInt(likeCount.textContent,10)||0;
+      n=liked?n+1:n-1;
+      likeCount.textContent=n;
+      likeBtn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      toast(liked?'已点赞，感谢你的支持':'已取消点赞');
+    });
+
+    var saveBtn=card.querySelector('.save-btn');
+    saveBtn.addEventListener('click',function(){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+      toast(saved?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems=[].slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      faqItems.forEach(function(other){other.classList.remove('open');});
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }else{
+        btn.setAttribute('aria-expanded','false');
+      }
+    });
+    btn.setAttribute('aria-expanded','false');
+  });
+
+  /* 弹窗控制 */
+  var submitModal=document.getElementById('submitModal');
+  var shareModal=document.getElementById('shareModal');
+  var shareLink=document.getElementById('shareLink');
+
+  function openModal(el){
+    el.classList.add('show');
+    var input=el.querySelector('input');
+    if(input)input.focus();
+  }
+  function closeModal(el){
+    el.classList.remove('show');
+  }
+  document.getElementById('openSubmitTop').addEventListener('click',function(){openModal(submitModal);});
+  document.getElementById('openShare').addEventListener('click',function(){
+    shareLink.value=window.location.href;
+    openModal(shareModal);
+  });
+  document.getElementById('shareFloat').addEventListener('click',function(){
+    shareLink.value=window.location.href;
+    openModal(shareModal);
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      closeModal(document.getElementById(btn.dataset.close));
+    });
+  });
+  [submitModal,shareModal].forEach(function(mask){
+    mask.addEventListener('click',function(e){
+      if(e.target===mask)closeModal(mask);
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      closeModal(submitModal);
+      closeModal(shareModal);
+    }
+  });
+
+  /* 投稿提交 */
+  document.getElementById('submitForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('submitEmail').value.trim();
+    var title=document.getElementById('submitTitleInput').value.trim();
+    if(!email||!title){toast('请完整填写邮箱与作品名称');return;}
+    closeModal(submitModal);
+    this.reset();
+    toast('投稿信息已提交，编辑团队将尽快与你联系');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    shareLink.value=window.location.href;
+    var ok=false;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(shareLink.value).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        shareLink.select();document.execCommand('copy');toast('链接已复制到剪贴板');
+      });
+    }else{
+      shareLink.select();
+      try{document.execCommand('copy');ok=true;}catch(err){}
+      toast(ok?'链接已复制到剪贴板':'请手动复制上方链接');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=[].slice.call(document.querySelectorAll('#mainNav a'));
+  var sections=['top','works','about','faq','join'].map(function(id){return document.getElementById(id);});
+  if('IntersectionObserver' in window){
+    var observer=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id=entry.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){if(s)observer.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
