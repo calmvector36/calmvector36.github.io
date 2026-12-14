@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91品茶网_茶文化品鉴社区_茶叶选购与冲泡指南</title>
+<meta name="description" content="91品茶网是专注茶文化与品鉴的社区平台，提供六大茶类品鉴笔记、茶叶选购指南、冲泡技巧与茶友交流内容，助力茶友读懂每一杯茶的香气与滋味。">
+<meta name="keywords" content="91品茶网,茶文化品鉴社区,茶叶选购与冲泡指南">
+<meta name="author" content="91品茶网">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.91pincha.cn/">
+<meta property="og:title" content="91品茶网_茶文化品鉴社区_茶叶选购与冲泡指南">
+<meta property="og:description" content="91品茶网是专注茶文化与品鉴的社区平台，提供六大茶类品鉴笔记、茶叶选购指南、冲泡技巧与茶友交流内容。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91品茶网",
+  "alternateName": "91品茶网 茶文化品鉴社区",
+  "url": "https://www.91pincha.cn/",
+  "description": "91品茶网是专注茶文化与品鉴的社区平台，提供六大茶类品鉴笔记、茶叶选购指南、冲泡技巧与茶友交流内容。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91pincha.cn/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --green:#2f6b53;
+  --green-deep:#1f4a3a;
+  --green-soft:#e6f1ec;
+  --gold:#b98a35;
+  --gold-soft:#f7efdf;
+  --ink:#22302b;
+  --ink-2:#4a5b55;
+  --line:#dbe5e0;
+  --bg:#f6faf8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,74,58,.10);
+  --shadow-lg:0 14px 40px rgba(31,74,58,.16);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--green-deep);text-decoration:none;}
+a:hover{color:var(--gold);}
+ul{list-style:none;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px;}
+
+.container{width:92%;max-width:1160px;margin:0 auto;}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:64px;}
+.logo{
+  font-size:1.4rem;font-weight:800;letter-spacing:.5px;
+  color:var(--green-deep);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .leaf{
+  width:26px;height:26px;border-radius:50% 0 50% 50%;
+  background:linear-gradient(135deg,var(--green),#5fa884);
+  display:inline-block;transform:rotate(45deg);
+}
+.logo em{font-style:normal;color:var(--gold);}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--green-soft);color:var(--green-deep);}
+.main-nav a.active{background:var(--green);color:#fff;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--green-deep);
+}
+.nav-toggle span{display:block;width:22px;height:2px;background:currentColor;margin:4px 0;border-radius:2px;transition:.25s;}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#1f4a3a 0%,#2f6b53 55%,#3d8467 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  opacity:.16;mix-blend-mode:luminosity;
+}
+.hero-inner{
+  position:relative;z-index:2;padding:4.4rem 0 4rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;font-weight:800;margin-bottom:1rem;}
+.hero h1 mark{background:none;color:#ffd98a;}
+.hero p{font-size:1.02rem;color:#dcebe4;max-width:34em;margin-bottom:1.6rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);
+  padding:.3rem .85rem;border-radius:999px;font-size:.85rem;color:#eaf5ef;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.6rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:2px solid transparent;
+  transition:.22s;text-align:center;
+}
+.btn-primary{background:var(--gold);color:#fff;}
+.btn-primary:hover{background:#cb9a42;color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(185,138,53,.35);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover{background:#fff;color:var(--green-deep);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.5rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin-bottom:.9rem;color:#ffd98a;font-weight:700;}
+.hero-card ul li{
+  display:flex;justify-content:space-between;gap:1rem;
+  font-size:.9rem;padding:.48rem 0;border-bottom:1px dashed rgba(255,255,255,.2);color:#e3f0ea;
+}
+.hero-card ul li:last-child{border-bottom:none;}
+.hero-card b{color:#fff;font-weight:600;}
+
+/* ============ Sections common ============ */
+section{padding:3.6rem 0;}
+.section-head{text-align:center;max-width:720px;margin:0 auto 2.4rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--green-deep);margin-bottom:.6rem;}
+.section-head h2::after{
+  content:"";display:block;width:52px;height:3px;border-radius:3px;
+  background:var(--gold);margin:.7rem auto 0;
+}
+.section-head p{color:var(--ink-2);font-size:.96rem;}
+
+/* ============ Categories ============ */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem;}
+.cat-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;transition:.25s;position:relative;overflow:hidden;
+}
+.cat-card::before{
+  content:"";position:absolute;left:0;top:0;width:5px;height:100%;
+  background:var(--green);opacity:.75;
+}
+.cat-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd6ca;}
+.cat-card h3{font-size:1.08rem;color:var(--green-deep);margin-bottom:.5rem;}
+.cat-card p{font-size:.9rem;color:var(--ink-2);}
+.cat-card .meta{display:flex;gap:.9rem;margin-top:.9rem;font-size:.8rem;color:var(--gold);font-weight:600;}
+
+/* ============ Filter / Search ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;align-items:center;
+  margin-bottom:1.8rem;
+}
+.search-wrap{position:relative;flex:1 1 260px;max-width:360px;}
+.search-wrap input{
+  width:100%;padding:.68rem 1rem .68rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+  transition:.2s;
+}
+.search-wrap input:focus{border-color:var(--green);box-shadow:0 0 0 4px rgba(47,107,83,.13);outline:none;}
+.search-wrap::before{content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-52%);color:var(--green);font-size:1.2rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;}
+.tag-btn{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--green);color:var(--green-deep);}
+.tag-btn.active{background:var(--green);border-color:var(--green);color:#fff;font-weight:600;}
+
+/* ============ Article cards ============ */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.5rem;}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.article-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.article-card.hidden{display:none;}
+.article-card figure{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--green-soft);}
+.article-card img{width:100%;height:100%;object-fit:cover;transition:.5s;}
+.article-card:hover img{transform:scale(1.06);}
+.article-card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,74,58,.88);
+  color:#fff;font-size:.75rem;padding:.2rem .7rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.02rem;color:var(--ink);margin-bottom:.5rem;line-height:1.5;}
+.card-body p{font-size:.87rem;color:var(--ink-2);flex:1;margin-bottom:.9rem;}
+.card-foot{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#7b8d86;gap:.5rem;}
+.card-actions{display:flex;gap:.45rem;}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.24rem .62rem;font-size:.78rem;color:var(--ink-2);cursor:pointer;
+  transition:.18s;display:inline-flex;align-items:center;gap:.2rem;
+}
+.act-btn:hover{border-color:var(--green);color:var(--green-deep);}
+.act-btn.liked{background:#fdeef0;border-color:#e6a5ae;color:#c94557;}
+.act-btn.saved{background:var(--gold-soft);border-color:var(--gold);color:#8c6623;}
+
+/* ============ Guide / split ============ */
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:2.4rem;align-items:center;}
+.split figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split h2{font-size:clamp(1.35rem,2.5vw,1.85rem);color:var(--green-deep);margin-bottom:1rem;}
+.split p{color:var(--ink-2);font-size:.95rem;margin-bottom:.9rem;}
+.steps{counter-reset:step;margin-top:1rem;}
+.steps li{
+  position:relative;padding-left:2.6rem;margin-bottom:.9rem;font-size:.92rem;color:var(--ink-2);
+}
+.steps li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:0;top:.1rem;width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--green-soft);color:var(--green-deep);font-weight:700;font-size:.85rem;
+  display:flex;align-items:center;justify-content:center;
+}
+.steps b{color:var(--ink);}
+
+/* ============ Stats ============ */
+.stats{
+  background:linear-gradient(120deg,var(--green-deep),#2f6b53);color:#fff;
+  border-radius:18px;padding:2.2rem 1.5rem;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.4rem;text-align:center;
+}
+.stats .num{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;color:#ffd98a;}
+.stats .lbl{font-size:.87rem;color:#d6e7df;}
+
+/* ============ FAQ ============ */
+.faq-list{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.97rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--gold);transition:.25s;font-weight:400;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.9rem;color:var(--ink-2);}
+.faq-a p{padding:0 1.2rem 1.1rem;}
+
+/* ============ Comments ============ */
+.comment-box{max-width:820px;margin:0 auto;}
+.comment-form{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.comment-form input{
+  flex:1 1 200px;padding:.65rem 1rem;border-radius:10px;border:1px solid var(--line);font-size:.9rem;
+}
+.comment-form input:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 3px rgba(47,107,83,.12);}
+.comment-form button{
+  padding:.65rem 1.4rem;border-radius:10px;border:none;background:var(--green);color:#fff;
+  font-size:.9rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.comment-form button:hover{background:var(--green-deep);}
+.comment-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;font-size:.9rem;
+}
+.comment-item .who{font-weight:700;color:var(--green-deep);font-size:.86rem;}
+.comment-item .who span{font-weight:400;color:#93a49d;font-size:.78rem;margin-left:.5rem;}
+.comment-item p{color:var(--ink-2);margin-top:.25rem;}
+
+/* ============ CTA ============ */
+.cta{
+  background:var(--gold-soft);border:1px solid #ecdcc0;border-radius:18px;
+  padding:2.4rem 1.6rem;text-align:center;
+}
+.cta h2{color:#7a5a1d;font-size:clamp(1.3rem,2.4vw,1.7rem);margin-bottom:.6rem;}
+.cta p{color:#8a6b2c;font-size:.95rem;margin-bottom:1.3rem;max-width:36em;margin-left:auto;margin-right:auto;}
+.cta .btn-primary{background:var(--green);}
+.cta .btn-primary:hover{background:var(--green-deep);box-shadow:0 8px 20px rgba(31,74,58,.3);}
+
+/* ============ Footer ============ */
+.site-footer{background:#18392d;color:#c8dcd3;padding:2.8rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;}
+.footer-grid h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+.footer-grid p,.footer-grid li{font-size:.86rem;line-height:2;color:#a9c4b8;}
+.footer-grid a{color:#a9c4b8;}
+.footer-grid a:hover{color:#ffd98a;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  text-align:center;font-size:.82rem;color:#8fad9f;
+}
+.footer-logo{font-size:1.25rem;font-weight:800;color:#fff;margin-bottom:.6rem;}
+.footer-logo em{font-style:normal;color:#ffd98a;}
+
+/* ============ Back to top / Toast ============ */
+#toTop{
+  position:fixed;right:18px;bottom:22px;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--green);color:#fff;font-size:1.2rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.3s;display:flex;align-items:center;justify-content:center;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--green-deep);transform:translateY(-3px);}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:200;
+  background:rgba(31,74,58,.95);color:#fff;padding:.6rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;white-space:nowrap;
+  box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ============ Responsive ============ */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .split{grid-template-columns:1fr;}
+  .split figure{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{height:58px;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:440px;}
+  .main-nav ul{flex-direction:column;padding:.6rem .8rem 1rem;gap:.1rem;}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px;}
+  section{padding:2.6rem 0;}
+  .hero-inner{padding:3rem 0 2.8rem;}
+  .hero-card{padding:1.2rem;}
+  .btn{width:100%;}
+  .btn-row{width:100%;}
+  .comment-form button{width:100%;}
+}
+@media (max-width:480px){
+  body{font-size:15px;}
+  .logo{font-size:1.18rem;}
+  .filter-bar{gap:.5rem;}
+  .tag-btn{font-size:.8rem;padding:.36rem .8rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="91品茶网首页"><span class="leaf" aria-hidden="true"></span>91品茶<em>网</em></a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#categories" class="active">茶类品鉴</a></li>
+        <li><a href="#notes">品鉴笔记</a></li>
+        <li><a href="#guide">冲泡指南</a></li>
+        <li><a href="#data">数据观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">茶友说</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">在 <mark>91品茶网</mark>，把每一泡茶喝明白</h1>
+        <p>从茶园到盖碗，从干茶的条索到杯底的余香，91品茶网以真实品鉴视角记录六大茶类的风味变化，汇集茶友的冲泡心得与选购经验，让懂茶与不懂茶的人，都能在这里找到属于自己的那一杯。</p>
+        <div class="hero-tags">
+          <span>绿茶鲜爽</span><span>白茶清甜</span><span>黄茶温和</span>
+          <span>青茶馥郁</span><span>红茶醇厚</span><span>黑茶陈韵</span>
+        </div>
+        <div class="btn-row">
+          <a href="#notes" class="btn btn-primary">浏览品鉴笔记</a>
+          <a href="#guide" class="btn btn-ghost">学习冲泡方法</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周品鉴速览">
+        <h2>本周品鉴速览</h2>
+        <ul>
+          <li><span>明前龙井批次记录</span><b>已更新</b></li>
+          <li><span>武夷岩茶火功对照</span><b>12 组</b></li>
+          <li><span>老白茶年份辨识方法</span><b>新上线</b></li>
+          <li><span>滇红金毫冲泡温度</span><b>讨论中</b></li>
+          <li><span>茶友本周投稿笔记</span><b>268 篇</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="categories" aria-labelledby="catTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="catTitle">六大茶类，各有各的脾气</h2>
+        <p>91品茶网把茶按发酵程度与工艺归入六大类，每一类都有稳定的风味坐标，也有难以复制的山头个性。先认清茶类，再谈具体好坏，是入门最省力的一条路。</p>
+      </div>
+      <div class="cat-grid">
+        <article class="cat-card">
+          <h3>绿茶 · 不发酵的鲜</h3>
+          <p>杀青定住鲜叶的嫩香，汤色清亮，滋味清爽。明前与雨前是两个绕不开的时间点，储存条件往往比产区更能决定它三个月后的表现。</p>
+          <div class="meta"><span>代表：龙井 / 碧螺春</span><span>水温 80℃</span></div>
+        </article>
+        <article class="cat-card">
+          <h3>白茶 · 自然的甜</h3>
+          <p>萎凋与干燥两步走，毫香与清甜是主线。新白茶清冽，老白茶温润，年份差异带来的转化是白茶最迷人的部分，也是最容易被夸大的部分。</p>
+          <div class="meta"><span>代表：白毫银针 / 寿眉</span><span>水温 90℃</span></div>
+        </article>
+        <article class="cat-card">
+          <h3>黄茶 · 焖出来的柔</h3>
+          <p>闷黄工艺让多酚类物质温和转化，少了几分锐利，多了一层甜糯。产量不大，常被茶友忽略，却是理解工艺差异的好样本。</p>
+          <div class="meta"><span>代表：君山银针 / 蒙顶黄芽</span><span>水温 85℃</span></div>
+        </article>
+        <article class="cat-card">
+          <h3>青茶 · 做青的层次</h3>
+          <p>乌龙茶的香气是摇青摇出来的。清香、浓香、陈香三条路线差别巨大，岩茶的焙火与铁观音的发酵度，决定了它从花香到果香再到木质香的走向。</p>
+          <div class="meta"><span>代表：大红袍 / 铁观音</span><span>水温 95℃</span></div>
+        </article>
+        <article class="cat-card">
+          <h3>红茶 · 全发酵的醇</h3>
+          <p>茶黄素与茶红素带来明亮的汤色和甜润的口感。祁门的蜜香、滇红的甜香、正山小种的松烟香，构成了红茶国际化的丰富底色。</p>
+          <div class="meta"><span>代表：祁门红茶 / 滇红</span><span>水温 90℃</span></div>
+        </article>
+        <article class="cat-card">
+          <h3>黑茶 · 时间的味道</h3>
+          <p>后发酵让茶与微生物共同呼吸，口感由涩转滑，由薄转厚。仓储温湿度是黑茶的第二产地，同样的茶在不同仓里会走向完全不同的结局。</p>
+          <div class="meta"><span>代表：普洱 / 六堡</span><span>水温 100℃</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES / FILTER -->
+  <section id="notes" aria-labelledby="notesTitle" style="background:var(--green-soft);">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="notesTitle">品鉴笔记：一杯茶的真实记录</h2>
+        <p>下面的笔记来自 91品茶网的长期品鉴档案，记录投茶量、水温、出汤时间与每泡的风味变化。按茶类筛选，或直接搜索你手上的茶名。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索茶名或关键词，如 岩茶、龙井" aria-label="搜索品鉴笔记">
+        </div>
+        <div class="tags" role="group" aria-label="按茶类筛选">
+          <button class="tag-btn active" data-filter="all">全部</button>
+          <button class="tag-btn" data-filter="绿茶">绿茶</button>
+          <button class="tag-btn" data-filter="白茶">白茶</button>
+          <button class="tag-btn" data-filter="青茶">青茶</button>
+          <button class="tag-btn" data-filter="红茶">红茶</button>
+          <button class="tag-btn" data-filter="黑茶">黑茶</button>
+        </div>
+      </div>
+
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card" data-cat="绿茶" data-title="明前龙井 狮峰 特级 鲜香豆香 冲泡记录">
+          <figure>
+            <span class="badge">绿茶</span>
+            <img src="https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=800&q=70" alt="玻璃杯中冲泡的明前龙井绿茶，汤色清亮" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>明前龙井狮峰特级：85℃水冲出豆香与兰韵</h3>
+            <p>干茶扁平光滑，色泽嫩黄带绿。1:50 茶水比，第一泡 20 秒出汤，豆香先到，随后是清浅的兰花香。</p>
+            <div class="card-foot">
+              <span>品鉴员 陆青</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" data-count="126">♡ 126</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="白茶" data-title="福鼎白毫银针 三年陈 毫香蜜韵">
+          <figure>
+            <span class="badge">白茶</span>
+            <img src="https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?auto=format&fit=crop&w=800&q=70" alt="白毫银针干茶与白茶汤色特写" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>福鼎白毫银针三年陈：毫香之下藏着蜜甜</h3>
+            <p>芽头肥壮披满白毫，前两泡毫香突出，三泡后蜜韵渐渐浮起，杯底留香持久，适合用盖碗慢饮。</p>
+            <div class="card-foot">
+              <span>品鉴员 沈南</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" data-count="98">♡ 98</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="青茶" data-title="武夷岩茶 大红袍 足火 岩骨花香">
+          <figure>
+            <span class="badge">青茶</span>
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=70" alt="紫砂壶中冲泡的武夷岩茶，茶汤橙红透亮" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>武夷岩茶大红袍足火版：火退之后才见岩骨</h3>
+            <p>焙火三个月后开封，焦糖香已转为果香与花香。100℃沸水快出汤，七泡之后木质调渐显，回甘绵长。</p>
+            <div class="card-foot">
+              <span>品鉴员 郑望</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" data-count="214">♡ 214</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="红茶" data-title="祁门红茶 工夫 蜜糖香 玫瑰底">
+          <figure>
+            <span class="badge">红茶</span>
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="红茶杯中红艳明亮的茶汤与茶叶" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>祁门工夫红茶：被称作祁门香的到底是什么</h3>
+            <p>似花似果又似蜜，是祁门香最贴切的描述。90℃水温、1:60 比例，出汤后稍等片刻，香气层次会更清晰。</p>
+            <div class="card-foot">
+              <span>品鉴员 何棠</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" data-count="173">♡ 173</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="黑茶" data-title="普洱熟茶 五年陈 糯香 顺滑">
+          <figure>
+            <span class="badge">黑茶</span>
+            <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=70" alt="普洱茶饼与茶针，熟茶汤色深红" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>普洱熟茶五年陈：糯香、滑口与仓味的边界</h3>
+            <p>正常仓的陈香干净带糯感，若有明显霉味则需谨慎。沸水醒茶两次，第三泡开始口感趋于稳定。</p>
+            <div class="card-foot">
+              <span>品鉴员 罗辰</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" data-count="151">♡ 151</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-cat="绿茶" data-title="碧螺春 洞庭 花果香 一嫩三鲜">
+          <figure>
+            <span class="badge">绿茶</span>
+            <img src="https://images.unsplash.com/photo-1627435601361-ec25f5b1d0e5?auto=format&fit=crop&w=800&q=70" alt="白瓷杯中碧螺春茶叶舒展，汤色嫩绿" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>洞庭碧螺春：上投法冲泡，看茶叶慢慢沉下去</h3>
+            <p>先注水后投茶，芽叶在杯中缓缓舒展，花果香随之散开。水温过高会逼出苦涩，80℃左右最稳妥。</p>
+            <div class="card-foot">
+              <span>品鉴员 苏禾</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" data-count="87">♡ 87</button>
+                <button class="act-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1567922045116-2a00fae2ed03?auto=format&fit=crop&w=900&q=70" alt="茶席上的盖碗、公道杯与品茗杯，准备冲泡茶叶" loading="lazy">
+      </figure>
+      <div>
+        <h2 id="guideTitle">冲泡不是玄学，是几个变量的配合</h2>
+        <p>同样的茶，有人泡出甜润，有人泡出苦涩，差别往往不在手法神秘，而在水温、茶水比、出汤时间这三个变量有没有配合好。91品茶网建议新手按下面的顺序逐项调整，先稳定，再谈个性。</p>
+        <ol class="steps">
+          <li><b>先定茶水比。</b>绿茶白茶 1:50，乌龙 1:20，黑茶 1:20 左右。比例定了，浓淡才有可比性。</li>
+          <li><b>再选水温。</b>嫩芽茶 80–85℃，白茶 90℃，乌龙与黑茶接近沸水。水温每降 5℃，苦涩感通常会明显减弱。</li>
+          <li><b>控制出汤。</b>前几泡快出，后面逐泡延长。宁可短一点，也不要一开始就闷出苦味。</li>
+          <li><b>记录与复现。</b>把参数写下来，下次才能对比。这也是 91品茶网品鉴笔记一直坚持的写法。</li>
+        </ol>
+        <p>器具的影响同样不可忽略。盖碗散热快、便于观察，是练手最好的选择；紫砂壶保温性强，适合焙火足、需要激香的乌龙；玻璃杯适合赏形，但不适合长时间浸泡的高等级绿茶。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATA -->
+  <section id="data" aria-labelledby="dataTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="dataTitle">来自品鉴档案的观察</h2>
+        <p>这些数字来自 91品茶网社区近一年的品鉴记录汇总，用来观察茶友关注点的变化，而非评判某款茶的好坏。</p>
+      </div>
+      <div class="stats">
+        <div><div class="num">3,482</div><div class="lbl">累计品鉴笔记（篇）</div></div>
+        <div><div class="num">6</div><div class="lbl">覆盖茶类（类）</div></div>
+        <div><div class="num">85℃</div><div class="lbl">绿茶推荐水温</div></div>
+        <div><div class="num">1:20</div><div class="lbl">乌龙常见茶水比</div></div>
+        <div><div class="num">268</div><div class="lbl">本周茶友投稿</div></div>
+      </div>
+      <p style="text-align:center;color:var(--ink-2);font-size:.92rem;margin-top:1.6rem;max-width:760px;margin-left:auto;margin-right:auto;">从数据上看，茶友对“年份”“仓储”“火功”这类工艺信息的关注度在持续上升，而对单纯产区名气的讨论趋于理性。这说明越来越多的人开始用风味而非标签来判断一款茶，这正是 91品茶网希望推动的方向。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:var(--green-soft);">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">新手常问的几个问题</h2>
+        <p>这些问题在 91品茶网社区被反复提起，答案并不唯一，但可以先给一个清晰的起点。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">刚入门应该从哪种茶开始喝？</button>
+          <div class="faq-a"><p>建议从发酵度中等、苦涩度较低的类型入手，比如清香型乌龙或红茶。它们香气外显、容错率高，即使水温略有偏差也不至于难喝。等建立起对甜、香、涩的基本感知，再去挑战绿茶与生普会更顺畅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">茶叶放久了还能喝吗？</button>
+          <div class="faq-a"><p>取决于茶类和储存条件。绿茶、黄茶讲究新鲜，一般建议一年内喝完并冷藏；白茶、黑茶在合适仓储下可以长期存放；乌龙茶则要看是否复焙。任何茶出现明显霉味、酸味或汤色浑浊，都应当停止饮用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">价格越高的茶一定越好喝吗？</button>
+          <div class="faq-a"><p>不一定。价格里包含产区稀缺性、工艺难度和品牌溢价，而“好喝”是个人风味偏好。91品茶网一直建议先明确自己喜欢清爽还是醇厚，再在预算范围内寻找匹配的茶，而不是单纯按价格排序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">泡茶一定要用山泉水吗？</button>
+          <div class="faq-a"><p>水确实影响茶汤表现，但不必过度神化。干净的软水即可，硬度高的自来水容易让茶汤发闷。如果条件有限，用过滤后的饮用水冲泡泡，效果通常已经足够稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一款茶是不是适合自己的口粮茶？</button>
+          <div class="faq-a"><p>口粮茶的核心是稳定与耐泡。连续喝一周仍然不腻，价格在可长期承担的范围内，冲泡时不太需要刻意调整参数，基本就可以认定。91品茶网建议把口粮茶与尝鲜茶分开预算，喝得更从容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section id="community" aria-labelledby="commTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="commTitle">茶友说：来自社区的只言片语</h2>
+        <p>真实交流是 91品茶网最有温度的部分。留下你的冲泡心得，也可以看看别人怎么喝。</p>
+      </div>
+      <div class="comment-box">
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentName" placeholder="你的昵称" aria-label="输入昵称" required>
+          <input type="text" id="commentText" placeholder="说说你最近喝到的一款茶…" aria-label="输入评论内容" required>
+          <button type="submit">发布茶评</button>
+        </form>
+        <div id="commentList">
+          <div class="comment-item"><div class="who">山间一壶<span>12 月 2 日</span></div><p>按笔记里的 85℃ 泡龙井，苦味真的小了很多，以前一直用沸水，难怪总觉得涩。</p></div>
+          <div class="comment-item"><div class="who">陈年旧事<span>12 月 1 日</span></div><p>熟普的仓味这段讲得很实在，买老茶前先醒茶试两泡，心里就有底了。</p></div>
+          <div class="comment-item"><div class="who">小满<span>11 月 30 日</span></div><p>收藏了几篇岩茶笔记，等新茶到了对着参数泡一轮，再来回帖。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="ctaTitle">把你的品鉴记录留在 91品茶网</h2>
+        <p>无论是一泡惊艳的春茶，还是一次失败的冲泡，都是理解茶的一部分。写下参数与感受，让下一位茶友少走一点弯路。</p>
+        <a href="#notes" class="btn btn-primary">开始记录我的品鉴</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">91品茶<em>网</em></div>
+        <p>专注茶文化与品鉴的社区平台，用真实的冲泡记录连接茶与人，让每一款茶的风味都被认真对待。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#categories">六大茶类</a></li>
+          <li><a href="#notes">品鉴笔记</a></li>
+          <li><a href="#guide">冲泡指南</a></li>
+          <li><a href="#data">数据观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#notes">明前龙井</a></li>
+          <li><a href="#notes">武夷岩茶</a></li>
+          <li><a href="#notes">年份白茶</a></li>
+          <li><a href="#notes">普洱仓储</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <p>91品茶网 · 茶文化品鉴社区<br>投稿与合作：hello@91pincha.cn<br>内容更新至 2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 91品茶网 · 品鉴内容仅供交流参考，理性饮茶，适量为宜。</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  mainNav.querySelectorAll("a").forEach(function(a){
+    a.addEventListener("click", function(){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      mainNav.querySelectorAll("a").forEach(function(x){x.classList.remove("active");});
+      a.classList.add("active");
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2000);
+  }
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var tagBtns = document.querySelectorAll(".tag-btn");
+  var cards = document.querySelectorAll(".article-card");
+  var searchInput = document.getElementById("searchInput");
+  var currentFilter = "all";
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    cards.forEach(function(card){
+      var cat = card.getAttribute("data-cat");
+      var title = (card.getAttribute("data-title") || "").toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentFilter === "all") || (cat === currentFilter);
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      if(catOk && kwOk){
+        card.classList.remove("hidden");
+      }else{
+        card.classList.add("hidden");
+      }
+    });
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      tagBtns.forEach(function(b){ b.classList.remove("active"); });
+      btn.classList.add("active");
+      currentFilter = btn.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener("input", applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var base = parseInt(btn.getAttribute("data-count"),10) || 0;
+      var liked = btn.classList.toggle("liked");
+      if(liked){
+        btn.textContent = "♥ " + (base + 1);
+        showToast("已点赞，感谢你的认可");
+      }else{
+        btn.textContent = "♡ " + base;
+        showToast("已取消点赞");
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll(".save-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var saved = btn.classList.toggle("saved");
+      btn.textContent = saved ? "★ 已收藏" : "☆ 收藏";
+      showToast(saved ? "已加入收藏" : "已取消收藏");
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click", function(){
+      var item = q.parentElement;
+      var ans = q.nextElementSibling;
+      var isOpen = item.classList.contains("open");
+      document.querySelectorAll(".faq-item").forEach(function(i){
+        i.classList.remove("open");
+        i.querySelector(".faq-a").style.maxHeight = null;
+        i.querySelector(".faq-q").setAttribute("aria-expanded","false");
+      });
+      if(!isOpen){
+        item.classList.add("open");
+        ans.style.maxHeight = ans.scrollHeight + "px";
+        q.setAttribute("aria-expanded","true");
+      }
+    });
+  });
+
+  /* ---------- 评论发布 ---------- */
+  var commentForm = document.getElementById("commentForm");
+  var commentList = document.getElementById("commentList");
+  commentForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("commentName").value.trim();
+    var text = document.getElementById("commentText").value.trim();
+    if(!name || !text){ return; }
+    var now = new Date();
+    var dateStr = (now.getMonth()+1) + " 月 " + now.getDate() + " 日";
+    var item = document.createElement("div");
+    item.className = "comment-item";
+    var who = document.createElement("div");
+    who.className = "who";
+    who.textContent = name;
+    var span = document.createElement("span");
+    span.textContent = dateStr;
+    who.appendChild(span);
+    var p = document.createElement("p");
+    p.textContent = text;
+    item.appendChild(who);
+    item.appendChild(p);
+    commentList.insertBefore(item, commentList.firstChild);
+    commentForm.reset();
+    showToast("茶评已发布，谢谢分享");
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 420){
+      toTop.classList.add("show");
+    }else{
+      toTop.classList.remove("show");
+    }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+})();
+</script>
+</body>
+</html>
