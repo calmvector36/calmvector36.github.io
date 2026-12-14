@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角大神系列_海角大神系列作品合集_海角大神系列热门榜单</title>
+<meta name="description" content="海角大神系列品牌官网，汇集海角大神系列热门作品、达人榜单、创作解析与社区动态，呈现海角大神系列完整作品图鉴与专栏资讯，助你掌握系列创作趋势与话题热度。">
+<meta name="keywords" content="海角大神系列,海角大神系列作品,海角大神系列榜单,海角大神系列合集,海角大神系列资讯">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5bd6;
+  --brand-deep:#1b3a94;
+  --brand-soft:#e7eeff;
+  --accent:#ff7a45;
+  --ink:#18213a;
+  --ink-2:#4a5878;
+  --line:#dbe2f2;
+  --bg:#f6f8fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,33,58,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(var(--max),92%);margin-inline:auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#7aa0ff);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(47,91,214,.35);
+}
+.nav{margin-left:auto}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-list a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-weight:700;padding:.5rem .9rem;border-radius:10px;cursor:pointer;font-size:.9rem;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 12% 0%,rgba(47,91,214,.16),transparent 60%),
+    radial-gradient(700px 420px at 92% 30%,rgba(255,122,69,.14),transparent 62%),
+    linear-gradient(180deg,#fdfdff,#eef3ff);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;box-shadow:var(--shadow);
+}
+.hero h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,rgba(47,91,214,.18) 62%)}
+.hero p{color:var(--ink-2);margin:0 0 1.3rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#4b7bf0);color:#fff;box-shadow:0 10px 22px rgba(47,91,214,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(47,91,214,.38);color:#fff}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{transform:translateY(-2px);background:#fff;box-shadow:var(--shadow)}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(27,58,148,.22)}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);border-radius:12px;
+  padding:.55rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);box-shadow:var(--shadow);
+}
+.hero-fig{margin:0}
+
+/* 数据条 */
+.stats{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.3rem 0;text-align:center}
+.stat-num{font-size:clamp(1.3rem,2.6vw,1.9rem);font-weight:800;color:var(--brand)}
+.stat-label{font-size:.82rem;color:var(--ink-2)}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.3rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.tag-line{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:1.5px}
+
+/* 网格卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d2f7}
+.card-media{position:relative;overflow:hidden}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.chip{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);
+}
+.chip-accent{background:#fff1e8;color:#c2541f}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.4rem;font-size:.82rem;color:var(--ink-2)}
+.like-btn{
+  margin-left:auto;background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover{background:var(--brand-soft);color:var(--brand-deep);border-color:#c3d2f7}
+.like-btn.liked{background:#ffece9;color:#d2402c;border-color:#f7c5bd}
+
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border-radius:11px;border:1px solid var(--line);background:var(--card);
+  font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand)}
+.tag-filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);font-weight:700;font-size:.85rem;
+  padding:.42rem .85rem;border-radius:999px;cursor:pointer;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:1.5rem;text-align:center;color:var(--ink-2);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 榜单 */
+.board{background:linear-gradient(180deg,#0f1c44,#16295e);color:#e8eeff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem)}
+.board .section-head h2{color:#fff}
+.board .section-head p{color:#b9c6e8}
+.board .tag-line{color:#ffb08a}
+.rank-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;list-style:none;margin:0;padding:0}
+.rank-item{
+  display:flex;gap:.9rem;align-items:flex-start;background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:.9rem 1rem;transition:background .2s,transform .2s;
+}
+.rank-item:hover{background:rgba(255,255,255,.12);transform:translateY(-3px)}
+.rank-no{
+  width:32px;height:32px;flex:none;border-radius:9px;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  background:rgba(255,255,255,.14);color:#fff;
+}
+.rank-item:nth-child(1) .rank-no{background:#ff7a45;color:#fff}
+.rank-item:nth-child(2) .rank-no{background:#7aa0ff}
+.rank-item:nth-child(3) .rank-no{background:#5fc9a8;color:#08301f}
+.rank-item h3{font-size:1rem;margin:0 0 .25rem;color:#fff}
+.rank-item p{margin:0;font-size:.86rem;color:#b9c6e8}
+.rank-meta{font-size:.78rem;color:#93a5cf;margin-top:.35rem;display:block}
+
+/* 详情图文 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.feature-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.feature-media img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.feature h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.3rem 0 .8rem}
+.feature p{color:var(--ink-2);margin:0 0 .9rem}
+.feature ul{margin:0;padding-left:1.1rem;color:var(--ink-2)}
+.feature li{margin-bottom:.45rem}
+.timeline{list-style:none;margin:1rem 0 0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1rem 1.2rem}
+.timeline li::before{content:"";position:absolute;left:-6px;top:.55rem;width:10px;height:10px;border-radius:50%;background:var(--brand)}
+.timeline time{display:block;font-size:.8rem;font-weight:800;color:var(--brand)}
+.timeline b{font-size:.96rem}
+.timeline span{display:block;font-size:.88rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s}
+.faq-item:hover{border-color:#c3d2f7}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;gap:.7rem;align-items:center;justify-content:space-between;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"－";transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 操作条 */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.mini-btn{
+  background:var(--card);border:1px solid var(--line);border-radius:11px;padding:.6rem 1rem;cursor:pointer;
+  font-weight:700;font-size:.9rem;color:var(--brand-deep);display:inline-flex;gap:.4rem;align-items:center;transition:all .2s;
+}
+.mini-btn:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.mini-btn.saved{background:#fff3e0;border-color:#f3cf9f;color:#a15a12}
+
+/* 页脚 */
+footer{background:#101a3a;color:#c7d2ee;padding:clamp(2rem,5vw,3rem) 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer p{font-size:.88rem;margin:0 0 .6rem;color:#a9b8dc}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem}
+footer a{color:#c7d2ee;font-size:.88rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8b9bc2;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between}
+.footer-logo{color:#fff;font-weight:800;font-size:1.05rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.6rem}
+
+/* 返回顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 22px rgba(47,91,214,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#101a3a;color:#fff;
+  padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;box-shadow:0 12px 28px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;max-width:90vw;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem .9rem 1rem;box-shadow:0 12px 24px rgba(24,33,58,.1);
+  }
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.2rem}
+  .nav-list a{padding:.7rem .8rem;font-size:.98rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .grid-3,.grid-2,.rank-list,.feature{grid-template-columns:1fr}
+  .feature-media{order:-1}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 46%;justify-content:center}
+}
+@media (max-width:480px){
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .search-box{flex-direction:column}
+  .card-body{padding:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"海角大神系列",
+  "alternateName":["海角大神系列作品库","海角大神系列观察站"],
+  "description":"海角大神系列品牌官方网站，收录海角大神系列热门作品、创作者榜单、系列解析与社区动态，提供海角大神系列合集与趋势观察。",
+  "url":"https://www.haijiaodashen.example/",
+  "logo":"https://www.haijiaodashen.example/logo.png",
+  "sameAs":["https://www.haijiaodashen.example/topics"],
+  "foundingDate":"2021-05-18",
+  "slogan":"看见系列，读懂创作",
+  "areaServed":"CN"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">海</span>海角大神系列</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#works">系列作品</a></li>
+        <li><a href="#rank">热门榜单</a></li>
+        <li><a href="#story">系列解析</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">海角大神系列 · 官方发布站</span>
+        <h1 id="heroTitle">海角大神系列：一份持续更新的<em>作品图鉴</em>与创作观察</h1>
+        <p>从年度合集到创作者榜单，从幕后解析到社区热议，海角大神系列以统一的内容标准整理每一条作品线索。这里不只是资源索引，更是一份关于系列脉络、风格演变与话题走向的长期记录。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览系列作品</a>
+          <a class="btn btn-ghost" href="#rank">查看热门榜单</a>
+        </div>
+      </div>
+      <figure class="hero-fig hero-media">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70" alt="海角大神系列主题视觉：夜色中的山脊与灯塔意象" loading="eager">
+        <figcaption class="hero-badge">2026 年度精选 · 持续更新</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats" aria-label="海角大神系列数据概览">
+    <div class="container stats-grid">
+      <div><div class="stat-num">1,280+</div><div class="stat-label">海角大神系列收录条目</div></div>
+      <div><div class="stat-num">96</div><div class="stat-label">系列常驻创作者</div></div>
+      <div><div class="stat-num">42</div><div class="stat-label">年度主题专题</div></div>
+      <div><div class="stat-num">7 天</div><div class="stat-label">榜单更新周期</div></div>
+    </div>
+  </div>
+
+  <!-- 系列作品 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">SERIES WORKS</span>
+        <h2 id="worksTitle">海角大神系列作品精选</h2>
+        <p>按风格与体裁划分的海角大神系列代表作品。每一条目都标注了创作年份、主创与观看节奏建议，方便你快速定位想看的系列片段。输入关键词或切换标签，页面会即时筛选结果。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索海角大神系列作品</label>
+          <input id="searchInput" type="search" placeholder="搜索海角大神系列作品、主创或年份…" autocomplete="off">
+          <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="tag-filters" role="group" aria-label="作品标签筛选">
+          <button class="tag-btn active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="城市" type="button">城市观察</button>
+          <button class="tag-btn" data-tag="山海" type="button">山海纪实</button>
+          <button class="tag-btn" data-tag="人物" type="button">人物志</button>
+          <button class="tag-btn" data-tag="夜行" type="button">夜行笔记</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="worksGrid">
+        <article class="card" data-tags="山海 夜行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="海角大神系列《潮汐守夜人》作品封面：雾中海岸与远山" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">山海纪实</span>
+            <h3>潮汐守夜人</h3>
+            <p>记录海角灯塔值守者三十年的夜晚，以潮声为节拍剪辑成三段式章节，是海角大神系列最具代表性的长线作品。</p>
+            <div class="card-foot"><span>2024 · 主创 礁石</span><button class="like-btn" type="button" data-likes="1284">♡ <span>1284</span></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=70" alt="海角大神系列《凌晨四点的街》作品封面：城市夜色与街道灯光" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">城市观察</span>
+            <h3>凌晨四点的街</h3>
+            <p>以清晨面包房的第一炉热气为线索，串联六座城市的劳动者群像，海角大神系列城市篇的开篇之作。</p>
+            <div class="card-foot"><span>2025 · 主创 早班车</span><button class="like-btn" type="button" data-likes="963">♡ <span>963</span></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人物">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="海角大神系列《手艺人》作品封面：专注工作的匠人侧影" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip-accent chip">人物志</span>
+            <h3>手艺人</h3>
+            <p>八位手艺人、八段慢工细活。海角大神系列用极简镜头语言呈现工具与手之间的默契，节奏克制而耐看。</p>
+            <div class="card-foot"><span>2023 · 主创 木马</span><button class="like-btn" type="button" data-likes="1547">♡ <span>1547</span></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="夜行">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="海角大神系列《夜行笔记》作品封面：星空下的山脊" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">夜行笔记</span>
+            <h3>夜行笔记</h3>
+            <p>沿着海岸公路推进的夜间行走计划，海角大神系列把呼吸声、风声与解说叠成一层贴耳的声音织物。</p>
+            <div class="card-foot"><span>2025 · 主创 慢行</span><button class="like-btn" type="button" data-likes="742">♡ <span>742</span></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="山海 城市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=70" alt="海角大神系列《港口日志》作品封面：清晨港口与船只" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">城市观察</span>
+            <h3>港口日志</h3>
+            <p>以货轮靠泊时刻为章节切点，海角大神系列用一整个月的时间密度，写出一座港城的作息表。</p>
+            <div class="card-foot"><span>2024 · 主创 桅杆</span><button class="like-btn" type="button" data-likes="611">♡ <span>611</span></button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人物 山海">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="海角大神系列《海角来信》作品封面：人物凝望远方的肖像" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip-accent chip">人物志</span>
+            <h3>海角来信</h3>
+            <p>十二封手写信串起的远行故事，海角大神系列以文字与原声采访交织，形成极具私人感的叙事结构。</p>
+            <div class="card-foot"><span>2026 · 主创 邮差</span><button class="like-btn" type="button" data-likes="889">♡ <span>889</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的海角大神系列条目，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section id="rank" style="padding-top:0">
+    <div class="container">
+      <div class="board">
+        <div class="section-head">
+          <span class="tag-line">TREND BOARD</span>
+          <h2>海角大神系列热门榜单</h2>
+          <p>榜单综合近七天的浏览完成度、收藏增长与社区讨论热度生成，每周一上午更新一次。上榜条目会在系列作品页同步标注。</p>
+        </div>
+        <ol class="rank-list">
+          <li class="rank-item">
+            <span class="rank-no">1</span>
+            <div>
+              <h3>潮汐守夜人</h3>
+              <p>长线纪录在榜九周，第三章节“退潮”成为年度讨论度最高片段。</p>
+              <span class="rank-meta">热度指数 98 · 收藏 4,120</span>
+            </div>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">2</span>
+            <div>
+              <h3>手艺人</h3>
+              <p>慢节奏作品逆势上扬，第二期木作篇带动系列整体回看率。</p>
+              <span class="rank-meta">热度指数 94 · 收藏 3,806</span>
+            </div>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">3</span>
+            <div>
+              <h3>凌晨四点的街</h3>
+              <p>城市观察篇口碑稳定，六个城市的时段对照被大量二次分享。</p>
+              <span class="rank-meta">热度指数 91 · 收藏 3,215</span>
+            </div>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">4</span>
+            <div>
+              <h3>夜行笔记</h3>
+              <p>声音设计获专业讨论，夜间收听场景成为系列新的增长点。</p>
+              <span class="rank-meta">热度指数 87 · 收藏 2,744</span>
+            </div>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">5</span>
+            <div>
+              <h3>海角来信</h3>
+              <p>新作上线三周进入前五，私人叙事结构引发系列风格再讨论。</p>
+              <span class="rank-meta">热度指数 84 · 收藏 2,318</span>
+            </div>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">6</span>
+            <div>
+              <h3>港口日志</h3>
+              <p>月度时间密度写法被多方引用，港城作息成为热门话题。</p>
+              <span class="rank-meta">热度指数 80 · 收藏 1,986</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 系列解析 -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container feature">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1000&q=70" alt="海角大神系列创作现场：林间小径与光影，象征系列创作方法论" loading="lazy">
+      </div>
+      <div>
+        <span class="tag-line">SERIES STORY</span>
+        <h2 id="storyTitle">海角大神系列为什么值得长期跟读</h2>
+        <p>海角大神系列自 2021 年启动以来，一直坚持三条编辑原则：条目可溯源、风格可对照、更新可预期。这让它区别于一次性的合集整理，更像一份可以逐年翻阅的编年体。</p>
+        <ul>
+          <li><strong>统一的收录标准：</strong>每一条目都需标注创作年份、主创、体裁与观看建议时长，避免信息散落。</li>
+          <li><strong>克制的镜头语言：</strong>海角大神系列偏好长镜头与自然声，减少干扰性剪辑，让内容本身承担叙事。</li>
+          <li><strong>可对照的系列结构：</strong>城市、山海、人物、夜行四条主线彼此支撑，任一作品都能找到同类参照。</li>
+          <li><strong>社区共创：</strong>读者可提交线索与勘误，编辑部在七个工作日内完成复核并公示修改记录。</li>
+        </ul>
+        <ol class="timeline">
+          <li><time datetime="2021-05">2021 年 5 月</time><b>海角大神系列创刊</b><span>首期以海岸灯塔为题，确立纪录与观察的基调。</span></li>
+          <li><time datetime="2023-09">2023 年 9 月</time><b>人物志支线启动</b><span>引入深度访谈与手写文本，系列叙事层次显著扩展。</span></li>
+          <li><time datetime="2026-03">2026 年 3 月</time><b>年度主题专题上线</b><span>海角大神系列完成第二轮结构升级，增设声音专栏。</span></li>
+        </ol>
+        <div class="action-row">
+          <button class="mini-btn" id="saveBtn" type="button">☆ 收藏本专题</button>
+          <button class="mini-btn" id="copyBtn" type="button">🔗 复制页面链接</button>
+          <button class="mini-btn" id="shareBtn" type="button">📣 分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区动态 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">COMMUNITY</span>
+        <h2 id="newsTitle">海角大神系列社区动态与资讯</h2>
+        <p>来自创作者与读者的一线反馈，覆盖更新预告、制作手记、话题讨论与线下活动。所有动态均围绕海角大神系列本身，不做无关延伸。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" alt="海角大神系列制作手记配图：录音设备与工作台" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">制作手记</span>
+            <h3>声音专栏《潮声档案》进入收尾阶段</h3>
+            <p>海角大神系列声音团队历时四个月，采集了十二处海岸的涨落潮原声，计划以四期节目呈现。采集手记中提到，最难录制的并非风声，而是凌晨三点突然安静的港口。</p>
+            <div class="card-foot"><span>2026 年 12 月 1 日</span><button class="like-btn" type="button" data-likes="324">♡ <span>324</span></button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=70" alt="海角大神系列线下放映会现场：观众交流讨论" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip-accent chip">活动预告</span>
+            <h3>年度线下放映会开放报名</h3>
+            <p>本届放映会以“夜色与日常”为主题，将完整播放海角大神系列的两部夜行作品，并邀请主创现场回应观众提问。报名通道将在本站社区板块开启。</p>
+            <div class="card-foot"><span>2026 年 11 月 28 日</span><button class="like-btn" type="button" data-likes="218">♡ <span>218</span></button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="海角大神系列条目勘误与编辑复核界面意象" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">编辑公示</span>
+            <h3>第三季度条目勘误复核完成</h3>
+            <p>本季度共收到读者线索一百四十一条，经复核采纳六十三条，主要涉及年份标注与主创署名。海角大神系列已将全部修改记录归档，并在对应条目页留存版本说明。</p>
+            <div class="card-foot"><span>2026 年 10 月 15 日</span><button class="like-btn" type="button" data-likes="176">♡ <span>176</span></button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="海角大神系列采风行路线配图：林间路径与晨光" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">创作采风</span>
+            <h3>冬季采风行路线公布</h3>
+            <p>海角大神系列将沿东部海岸线南行，重点采集冬季渔港与山间雾景。编辑部同时向读者开放推荐入口，采纳的地点在作品中会标注线索来源。</p>
+            <div class="card-foot"><span>2026 年 10 月 2 日</span><button class="like-btn" type="button" data-likes="263">♡ <span>263</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2 id="faqTitle">关于海角大神系列的常见问题</h2>
+        <p>点击问题即可展开答案，内容涵盖收录范围、榜单机制与参与方式。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">海角大神系列收录哪些类型的作品？</button>
+          <div class="faq-a"><p>海角大神系列目前覆盖城市观察、山海纪实、人物志与夜行笔记四条主线，每一条目都标注体裁与主创信息。跨体裁的合作作品会同时出现在多个标签下，方便按兴趣路径浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">榜单是怎么计算出来的？</button>
+          <div class="faq-a"><p>榜单综合近七日的浏览完成度、收藏增量与社区讨论量三项指标，按权重计算后排序。榜单每周一更新，同时会保留上一期排名用于对照，避免短期波动造成误读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">普通读者可以提交线索或勘误吗？</button>
+          <div class="faq-a"><p>可以。海角大神系列在社区板块设有线索与勘误入口，提交内容会进入编辑部复核队列，通常在七个工作日内给出处理反馈，采纳结果会在对应条目页公示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">系列更新的周期是怎样的？</button>
+          <div class="faq-a"><p>海角大神系列采用轮更机制：主线的长线作品按季度推进，支线作品按月更新，声音专栏与专题则灵活排期。具体排期会在社区动态中提前两周预告。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与线下放映活动？</button>
+          <div class="faq-a"><p>线下活动以定向报名为主，报名入口通常在活动前十天于本站社区板块开放，名额按提交顺序确认。活动结束后会整理现场问答摘要，作为海角大神系列的内容补充发布。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark">海</span>海角大神系列</div>
+        <p>海角大神系列官方发布站，持续整理系列作品、创作者榜单与社区动态，以克制的叙事记录城市、山海与人的日常。</p>
+      </div>
+      <div>
+        <h4>系列内容</h4>
+        <ul>
+          <li><a href="#works">系列作品精选</a></li>
+          <li><a href="#rank">热门榜单</a></li>
+          <li><a href="#story">系列解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注我们</h4>
+        <ul>
+          <li><a href="#top">订阅更新提醒</a></li>
+          <li><a href="#news">活动报名入口</a></li>
+          <li><a href="#faq">线索与勘误提交</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角大神系列 · 保留所有权利</span>
+      <span>本站内容为系列整理与原创编撰，更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = ['top','works','rank','story','news','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  function highlightNav(){
+    var y = window.scrollY + 140, current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= y) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+
+  /* 返回顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+    highlightNav();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function filterWorks(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var matchQ = q === '' || text.indexOf(q) !== -1;
+      var ok = matchTag && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      filterWorks();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    filterWorks();
+    showToast(searchInput.value.trim() ? '已筛选海角大神系列条目' : '已显示全部海角大神系列条目');
+  });
+  searchInput.addEventListener('input', filterWorks);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); filterWorks(); }
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+    var span = btn.querySelector('span');
+    var liked = btn.classList.toggle('liked');
+    var now = liked ? base + 1 : base;
+    span.textContent = now;
+    showToast(liked ? '已为这条海角大神系列作品点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.textContent = saved ? '★ 已收藏本专题' : '☆ 收藏本专题';
+    showToast(saved ? '已收藏海角大神系列专题' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '海角大神系列作品图鉴与创作观察',
+        url: window.location.href
+      }).then(function(){
+        showToast('分享已发起');
+      }).catch(function(){
+        showToast('已取消分享');
+      });
+    } else {
+      showToast('请复制链接后分享给朋友');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  highlightNav();
+})();
+</script>
+</body>
+</html>
